@@ -261,6 +261,44 @@ export const cities: CityInfo[] = [
   },
 ];
 
+// Closest 3-4 cities by real geography (only slugs present in cities[] above).
+export const nearbyCities: Record<string, string[]> = {
+  hemet: ["east-hemet", "valle-vista", "san-jacinto", "homeland"],
+  "san-jacinto": ["hemet", "valle-vista", "east-hemet", "idyllwild"],
+  winchester: ["french-valley", "wildomar", "sage", "homeland"],
+  menifee: ["romoland", "homeland", "french-valley", "wildomar"],
+  homeland: ["hemet", "romoland", "menifee", "valle-vista"],
+  "east-hemet": ["hemet", "sage", "valle-vista", "san-jacinto"],
+  "valle-vista": ["hemet", "sage", "homeland", "san-jacinto"],
+  sage: ["hemet", "winchester", "valle-vista", "east-hemet"],
+  idyllwild: ["san-jacinto", "hemet", "valle-vista", "aguanga"],
+  aguanga: ["french-valley", "wildomar", "winchester"],
+  romoland: ["menifee", "homeland", "nuevo-lakeview", "moreno-valley"],
+  "nuevo-lakeview": ["moreno-valley", "romoland", "menifee", "homeland"],
+  "french-valley": ["winchester", "wildomar", "menifee", "aguanga"],
+  wildomar: ["french-valley", "winchester", "menifee", "aguanga"],
+  "moreno-valley": ["nuevo-lakeview", "romoland", "menifee"],
+};
+
+// Honest tiered average response window, by city.
+export const responseZone: Record<string, string> = {
+  hemet: "15-30 min average",
+  winchester: "20-35 min average",
+  menifee: "20-35 min average",
+  "san-jacinto": "20-35 min average",
+  homeland: "20-35 min average",
+  "east-hemet": "20-35 min average",
+  "valle-vista": "20-35 min average",
+  sage: "20-35 min average",
+  "french-valley": "30-40 min average",
+  wildomar: "30-40 min average",
+  romoland: "30-40 min average",
+  "nuevo-lakeview": "30-40 min average",
+  "moreno-valley": "35-45 min average",
+  idyllwild: "45-60 min average",
+  aguanga: "45-60 min average",
+};
+
 export const services = [
   { slug: "emergency-towing", name: "Emergency Towing", short: "Emergency Towing" },
   { slug: "roadside-assistance", name: "Roadside Assistance", short: "Roadside Assistance" },

@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import Phone from "../../components/Phone.astro";
 import QuoteForm from "../../components/QuoteForm.astro";
 import TrustBadges from "../../components/TrustBadges.astro";
-import { cities, findCity, services } from "../../lib/cities";
+import { cities, findCity, services, responseZone } from "../../lib/cities";
 import { phone } from "../../lib/constants";
 import { breadcrumbSchema, faqSchema } from "../../lib/schema";
 import { cityHeroes } from "../../lib/city-heroes";
@@ -148,6 +148,15 @@ const description = `Need towing in ${c.name}, CA? We provide 24/7 emergency tow
           {c.landmarks.join(", ")}
         </div>
       </div>
+      {responseZone[city] && (
+        <div class="mt-4 pt-4 border-t border-gray-200 text-sm text-gray-600">
+          <p>
+            <span class="font-semibold text-gray-900">Response Times in {c.name}:</span>{" "}
+            {responseZone[city]}.
+          </p>
+          <p class="text-xs text-gray-500 mt-1">Rush hour and mountain roads can add time.</p>
+        </div>
+      )}
     </section>
 
     <!-- Quote form -->

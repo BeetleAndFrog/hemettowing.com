@@ -2,11 +2,11 @@
 import Layout from "../../../layouts/Layout.astro";
 import Phone from "../../../components/Phone.astro";
 import QuoteForm from "../../../components/QuoteForm.astro";
-import { cities, findCity, services } from "../../../lib/cities";
+import { cities, findCity, services, nearbyCities } from "../../../lib/cities";
 import { phone } from "../../../lib/constants";
 import { serviceSchema, breadcrumbSchema, faqSchema } from "../../../lib/schema";
 import { cityServiceCopy } from "../../../lib/city-service-copy";
-import { cityHeroes } from "../../../lib/city-heroes";
+import { cityHeroes, servicePhotos } from "../../../lib/city-heroes";
 
 export function getStaticPaths() {
   const params: { params: { city: string; service: string } }[] = [];
@@ -65,6 +65,11 @@ const detail = serviceDetails[service];
 const cityKey = `${city}:${service}`;
 const cityCopy = cityServiceCopy[cityKey];
 const hero = cityHeroes.find((h) => h.filename === `${city}.webp`);
+const servicePhoto = servicePhotos[service];
+const siblingServices = services.filter((x) => x.slug !== service);
+const nearby = (nearbyCities[city] ?? [])
+  .map((slug) => findCity(slug))
+  .filter((x) => x !== undefined);
 
 const titleBase = s.slug === "roadside-assistance" ? "Roadside Assistance" : s.name;
 const title = `${titleBase} in ${c.name}, CA: 24/7 ${s.name}`;
@@ -119,6 +124,16 @@ const description = `Need ${s.name.toLowerCase()} in ${c.name}? We provide 24/7 
   )}
 
   <div class="max-w-6xl mx-auto px-4 pb-20 md:pb-28">
+    {servicePhoto && (
+      <section class="mb-8">
+        <img
+          src={servicePhoto}
+          alt={`${s.name} truck in ${c.name}`}
+          loading="lazy"
+          class="w-full rounded-xl object-cover aspect-[16/7]"
+        />
+      </section>
+    )}
     {cityCopy ? (
       <>
         <p class="text-gray-600 text-lg mb-6 max-w-3xl">{cityCopy.hook}</p>
@@ -191,6 +206,35 @@ const description = `Need ${s.name.toLowerCase()} in ${c.name}? We provide 24/7 
         </div>
       </>
     )}
+
+    <div class="grid md:grid-cols-2 gap-8 mb-12">
+      <section>
+        <h2 class="text-lg font-bold mb-4">More services in {c.name}</h2>
+        <div class="flex flex-wrap gap-3">
+          {siblingServices.map((ss) => (
+            <a
+              href={`/cities/${city}/${ss.slug}`}
+              class="px-4 py-2 bg-gray-50 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100 transition"
+            >
+              {ss.name}
+            </a>
+          ))}
+        </div>
+      </section>
+      <section>
+        <h2 class="text-lg font-bold mb-4">{s.name} in Nearby Areas</h2>
+        <div class="flex flex-wrap gap-3">
+          {nearby.map((nc) => (
+            <a
+              href={`/cities/${nc.slug}/${service}`}
+              class="px-4 py-2 bg-gray-50 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-100 transition"
+            >
+              {nc.name}
+            </a>
+          ))}
+        </div>
+      </section>
+    </div>
 
     <div class="bg-gray-50 p-8 rounded-xl text-center">
       <h2 class="text-2xl font-bold mb-3">

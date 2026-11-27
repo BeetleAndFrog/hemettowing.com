@@ -13,3 +13,12 @@ export const cityHeroes: CityHero[] = [
   { filename: "valle-vista.webp", alt: "Branded red Hemet Towing flatbed truck on a Valle Vista road with citrus groves and San Jacinto Valley mountains." },
   { filename: "sage.webp", alt: "Branded red Hemet Towing flatbed truck travelling on an open Sage road at golden hour with chaparral and mountain views." },
 ];
+
+// Per-service photos used on city mesh pages (all exist in public/images).
+export const servicePhotos: Record<string, string> = {
+  "emergency-towing": "/images/emergency-night-response.webp",
+  "roadside-assistance": "/images/roadside-jumpstart.webp",
+  "long-distance-towing": "/images/flatbed-securement-detail.webp",
+  "motorcycle-towing": "/images/motorcycle-securement.webp",
+  "heavy-duty-towing": "/images/heavy-duty-recovery.webp",
+};
