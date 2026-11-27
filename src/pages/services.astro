@@ -111,11 +111,11 @@ const collectionSchema = JSON.stringify({
               />
             </div>
             <div class="max-w-xl">
-              <div class="flex items-center gap-3 mb-4">
+              <div class="mb-4">
                 <div class="iconbox" set:html={icons[svc.icon]} />
-                <p class="text-emergency font-semibold text-sm">{svc.tagline}</p>
               </div>
               <h2 class="text-2xl md:text-3xl font-bold mb-4 group-hover:text-emergency transition">{svc.title}</h2>
+              <p class="text-gray-500 font-medium mb-5">{svc.tagline}</p>
               <p class="text-gray-600 leading-relaxed mb-6">{svc.desc}</p>
               <div class="grid sm:grid-cols-2 gap-2.5 mb-6">
                 {svc.details.map((d) => (

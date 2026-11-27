@@ -97,12 +97,14 @@ const description = `Need towing in ${c.name}, CA? We provide 24/7 emergency tow
     <section class="mb-16">
       <h2 class="text-2xl font-bold mb-3">Towing in {c.name} Neighborhoods</h2>
       <p class="text-gray-500 text-sm mb-8">We know these roads. Here's what to expect in each area.</p>
-      <div class="grid md:grid-cols-2 gap-6">
+      <div class="divide-y divide-gray-100 border-y border-gray-100">
         {c.neighborhoods.map((n) => (
-          <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-            <h3 class="font-bold text-gray-900 mb-1">{n.name}</h3>
-            <p class="text-xs text-gray-500 mb-2">Major roads: {n.roads}</p>
-            <p class="text-sm text-gray-600">{n.towing_note}</p>
+          <div class="py-5 md:grid md:grid-cols-[1fr_2fr] md:gap-8">
+            <div>
+              <h3 class="font-bold text-gray-900">{n.name}</h3>
+              <p class="text-xs text-gray-500 mt-0.5">{n.roads}</p>
+            </div>
+            <p class="text-sm text-gray-600 mt-2 md:mt-0">{n.towing_note}</p>
           </div>
         ))}
       </div>
@@ -111,21 +113,20 @@ const description = `Need towing in ${c.name}, CA? We provide 24/7 emergency tow
     <!-- Services grid -->
     <section class="mb-12">
       <h2 class="text-2xl font-bold mb-6">Our {c.name} Towing Services</h2>
-      <div class="grid md:grid-cols-2 gap-6">
+      <div class="divide-y divide-gray-100 border-y border-gray-100">
         {services.map((s) => {
           const iconName = serviceIconMap[s.slug] || "truck";
           return (
             <a
               href={`/cities/${city}/${s.slug}`}
-              class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm hover:border-emergency/30 hover:shadow-md transition group flex items-start gap-4"
+              class="group flex items-center gap-4 py-5 hover:bg-gray-50/60 transition px-2 -mx-2 rounded-lg"
             >
-              <div class="iconbox mt-0.5" set:html={icons[iconName]} />
-              <div>
-                <h3 class="font-semibold mb-1 group-hover:text-emergency transition">
-                  {s.name} in {c.name}
-                </h3>
-                <p class="text-sm text-gray-500">Available 24/7 &rarr;</p>
+              <div class="iconbox shrink-0" set:html={icons[iconName]} />
+              <div class="flex-1">
+                <h3 class="font-semibold group-hover:text-emergency transition">{s.name} in {c.name}</h3>
+                <p class="text-sm text-gray-500">Available 24/7</p>
               </div>
+              <span class="text-emergency font-semibold text-sm shrink-0">&rarr;</span>
             </a>
           );
         })}
