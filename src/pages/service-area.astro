@@ -6,21 +6,21 @@ import { breadcrumbSchema, faqSchema } from "../lib/schema";
 
 const limitedAreas = ["idyllwild", "aguanga"];
 const faqs = [
-  { q: "How fast can you reach me on Domenigoni Parkway?", a: "Domenigoni is one of our fastest response corridors — typically 15–25 minutes depending on traffic. It's a major route and we stage trucks to cover it." },
+  { q: "How fast can you reach me on Domenigoni Parkway?", a: "Domenigoni is one of our fastest response corridors: typically 15–25 minutes depending on traffic. It's a major route and we stage trucks to cover it." },
   { q: "Do you cover the 74 going up the mountain?", a: "Yes, we serve the 74 corridor from Hemet up toward Mountain Center, but response times vary based on how far up the grade you are. Call and we'll give you an accurate ETA." },
   { q: "What about Menifee and Winchester?", a: "Covered. Menifee and Winchester are part of our standard service area along the Domenigoni corridor. We handle calls there daily." },
-  { q: "Can you reach me if I'm on a side street or rural road?", a: "Yes. We know Hemet's side streets and rural routes. Just give us a land reference — cross streets, landmarks, or even GPS coordinates — and we'll find you." },
+  { q: "Can you reach me if I'm on a side street or rural road?", a: "Yes. We know Hemet's side streets and rural routes. Just give us a land reference: cross streets, landmarks, or even GPS coordinates: and we'll find you." },
 ];
 ---
 
 <Layout
-  title="Service Area — Hemet Towing | Cities We Serve"
+  title="Service Area: Hemet Towing | Cities We Serve"
   description="We provide towing and roadside assistance throughout Hemet, San Jacinto, Menifee, Winchester, Homeland, and all surrounding areas."
   canonical="https://hemettowing.com/service-area"
 >
   <script type="application/ld+json" set:html={faqSchema(faqs)} />
 
-  <section class="relative text-white py-16 md:py-24 overflow-hidden">
+  <section class="relative text-white py-20 md:py-28 overflow-hidden">
     <div class="absolute inset-0">
       <img src="/images/service-area-hemet.webp" alt="" fetchpriority="high" class="w-full h-full object-cover" />
       <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
@@ -28,7 +28,7 @@ const faqs = [
     <div class="max-w-6xl mx-auto px-4 relative">
       <a href="/" class="text-emergency-light text-sm mb-4 inline-block hover:underline opacity-80 hover:opacity-100 transition">&larr; Back to Home</a>
       <h1 class="text-3xl md:text-4xl font-bold mt-2 mb-3">Service Area</h1>
-      <p class="text-lg text-gray-300 max-w-2xl">We cover Hemet and all surrounding areas — if you're here, we'll get to you.</p>
+      <p class="text-lg text-gray-300 max-w-2xl">We cover Hemet and all surrounding areas: if you're here, we'll get to you.</p>
       <div class="mt-6">
         <Phone variant="hero" />
       </div>
@@ -60,7 +60,7 @@ const faqs = [
       <p class="text-gray-600 mb-4">
         Because Hemet sits between the San Jacinto Mountains and the valley floor, our coverage area has some
         unique quirks. Main roads like Florida Avenue, Domenigoni Parkway, State Street, and the 79 corridor
-        are always our fastest response zones — we can reach most breakdowns there within 20 minutes.
+        are always our fastest response zones: we can reach most breakdowns there within 20 minutes.
       </p>
       <p class="text-gray-600 mb-4">
         For mountain-adjacent areas like Sage, Valle Vista, and the 74 corridor, response times may stretch to
@@ -69,7 +69,7 @@ const faqs = [
         leave you waiting blind.
       </p>
       <p class="text-gray-600">
-        For Idyllwild and Aguanga, our coverage is limited — the mountain roads and remote terrain require
+        For Idyllwild and Aguanga, our coverage is limited: the mountain roads and remote terrain require
         specific equipment and extra travel time. Always call first and we'll let you know if we can
         reach you and how fast.
       </p>

@@ -5,16 +5,16 @@ import QuoteForm from "../components/QuoteForm.astro";
 import { serviceSchema, breadcrumbSchema, faqSchema } from "../lib/schema";
 
 const faqs = [
-  { q: "How fast will you get here?", a: "Most emergency calls within Hemet city limits get a truck in 20–30 minutes. During extreme heat waves or after major accidents, it may be a bit longer — but we prioritize emergency calls above everything else." },
+  { q: "How fast will you get here?", a: "Most emergency calls within Hemet city limits get a truck in 20–30 minutes. During extreme heat waves or after major accidents, it may be a bit longer: but we prioritize emergency calls above everything else." },
   { q: "Do you handle accidents on the 79 or 74?", a: "Absolutely. We respond to accidents and breakdowns on all major corridors including Highway 74, the 79, Domenigoni Parkway, and Florida Avenue. Our drivers are experienced with mountain road recoveries too." },
-  { q: "What if my car is completely dead?", a: "No problem. We bring flatbed and rollback trucks that can load a non-running vehicle safely. We don't need your car to move — we do all the work." },
-  { q: "Do you offer a senior discount?", a: "Yes — 10% off for Hemet-area seniors. Just mention it when you call and our dispatcher will apply it." },
-  { q: "What payment methods do you take?", a: "Cash, credit cards, and debit cards. We also work with most major insurance roadside assistance plans — just check with your provider and let us know the details." },
+  { q: "What if my car is completely dead?", a: "No problem. We bring flatbed and rollback trucks that can load a non-running vehicle safely. We don't need your car to move: we do all the work." },
+  { q: "Do you offer a senior discount?", a: "Yes: 10% off for Hemet-area seniors. Just mention it when you call and our dispatcher will apply it." },
+  { q: "What payment methods do you take?", a: "Cash, credit cards, and debit cards. We also work with most major insurance roadside assistance plans: just check with your provider and let us know the details." },
 ];
 ---
 
 <Layout
-  title="Emergency Towing Hemet — 24/7 Emergency Tow Truck Service"
+  title="Emergency Towing Hemet: 24/7 Emergency Tow Truck Service"
   description="Immediate emergency towing in Hemet, CA. Available 24/7 for accidents, breakdowns, and roadside emergencies. Fast response, local service."
   canonical="https://hemettowing.com/emergency-towing"
 >
@@ -28,7 +28,7 @@ const faqs = [
   ])} />
   <script type="application/ld+json" set:html={faqSchema(faqs)} />
 
-  <section class="relative text-white py-16 md:py-24 overflow-hidden">
+  <section class="relative text-white py-20 md:py-28 overflow-hidden">
     <div class="absolute inset-0">
       <img src="/images/emergency-night-response.webp" alt="" fetchpriority="high" class="w-full h-full object-cover" />
       <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
@@ -44,7 +44,7 @@ const faqs = [
   </section>
 
   <div class="max-w-4xl mx-auto px-4 py-12">
-    <p class="text-gray-600 text-lg mb-8">When your car breaks down in the middle of nowhere — or worse, in the middle of traffic — you need help immediately. That's exactly what we're here for.</p>
+    <p class="text-gray-600 text-lg mb-8">When your car breaks down in the middle of nowhere: or worse, in the middle of traffic: you need help immediately. That's exactly what we're here for.</p>
 
     <div class="grid md:grid-cols-2 gap-8 mb-12">
       <div>
@@ -67,7 +67,7 @@ const faqs = [
       <h2 class="text-2xl font-bold mb-4">Why Hemet Drivers Choose Us</h2>
       <div class="grid md:grid-cols-3 gap-4">
         {[
-          { t: "24/7 Availability", d: "Day, night, weekend, holiday — we never close. If you're stuck, call us." },
+          { t: "24/7 Availability", d: "Day, night, weekend, holiday: we never close. If you're stuck, call us." },
           { t: "Fast Response", d: "We prioritize emergency calls. Most arrivals within 20-30 minutes." },
           { t: "Local Knowledge", d: "We know Hemet's roads, traffic patterns, and shortcuts." },
         ].map((item) => (
@@ -83,19 +83,19 @@ const faqs = [
       <h2 class="text-2xl font-bold mb-4">Why Breakdowns Happen More in Hemet</h2>
       <p class="text-gray-600 mb-4">
         Living in Hemet means dealing with conditions that are uniquely hard on vehicles. When summer hits and
-        temperatures climb past 110°F, car batteries are the first thing to go — they simply cook under the hood.
+        temperatures climb past 110°F, car batteries are the first thing to go: they simply cook under the hood.
         We see battery failures spike every July through September, especially on Florida Avenue and Domenigoni
         Parkway where idling in traffic adds to the heat load.
       </p>
       <p class="text-gray-600 mb-4">
-        Then there's Highway 74 — a beautiful drive through the San Jacinto Mountains, but brutal on brakes
+        Then there's Highway 74: a beautiful drive through the San Jacinto Mountains, but brutal on brakes
         and cooling systems. Steep grades coming down into Hemet push engines to their limit, and we pull overheated
         vehicles off that road more than any other stretch in the valley. Throw in the flood risk along Warren Road
         and the 79 corridor during monsoon season, and you've got a recipe for breakdowns that most cities
         just don't see.
       </p>
       <p class="text-gray-600">
-        That's why our drivers know to check for heat-related failures first — melted belts, blown hoses,
+        That's why our drivers know to check for heat-related failures first: melted belts, blown hoses,
         dead batteries, and seized alternators. It's not guesswork; it's experience with Hemet's
         specific conditions.
       </p>
@@ -106,11 +106,11 @@ const faqs = [
       <p class="text-gray-600 mb-4">
         Nearly one in four Hemet residents is 65 or older, and we know that getting stranded is more stressful
         when you're on your own. If you're a senior driver stuck on the side of the road, tell our
-        dispatcher — we flag senior calls for priority response and offer a 10% discount to Hemet seniors.
+        dispatcher: we flag senior calls for priority response and offer a 10% discount to Hemet seniors.
       </p>
       <p class="text-gray-600">
         We'll stay with you until you're safe, help you arrange a ride if needed, and make sure your
-        vehicle gets to a shop you trust. No upselling, no pressure — just reliable help.
+        vehicle gets to a shop you trust. No upselling, no pressure: just reliable help.
       </p>
     </section>
 
@@ -119,7 +119,7 @@ const faqs = [
       <p class="text-gray-600 mb-4">
         If your vehicle is unsafe to drive or blocking traffic, it's an emergency. That includes accidents,
         sudden mechanical failures, flat tires on busy roads, and any situation where you're stranded in
-        extreme heat or poor weather. Don't second-guess yourself — if you feel unsafe, call. We'd
+        extreme heat or poor weather. Don't second-guess yourself: if you feel unsafe, call. We'd
         rather roll a truck and find it's a simple fix than have you wait in danger.
       </p>
       <p class="text-gray-600">

@@ -16,11 +16,11 @@ export const cities: CityInfo[] = [
     county: "Riverside",
     population: "93,000",
     description:
-      "Hemet is the heart of the San Jacinto Valley — a growing city where Florida Avenue, Domenigoni Parkway, and the 79 corridor see constant traffic. With 22.8% seniors and extreme summer heat, breakdowns here are a way of life, not a rare event.",
+      "Hemet is the heart of the San Jacinto Valley: a growing city where Florida Avenue, Domenigoni Parkway, and the 79 corridor see constant traffic. With 22.8% seniors and extreme summer heat, breakdowns here are a way of life, not a rare event.",
     landmarks: ["Diamond Valley Lake", "Western Science Center", "Hemet Valley Mall"],
     keywords: ["Hemet towing", "towing Hemet CA", "Hemet roadside assistance", "24 hour towing Hemet"],
     neighborhoods: [
-      { name: "East Hemet", roads: "Florida Ave, Stetson Ave, Warren Rd", towing_note: "High heat zone — batteries and cooling systems fail here more than anywhere else in Hemet." },
+      { name: "East Hemet", roads: "Florida Ave, Stetson Ave, Warren Rd", towing_note: "High heat zone: batteries and cooling systems fail here more than anywhere else in Hemet." },
       { name: "West Hemet / Valle Vista", roads: "Florida Ave, Stanford St, California Ave", towing_note: "Dense residential with narrow streets. Seniors living alone = frequent lockout and jump-start calls." },
       { name: "Diamond Valley Lake area", roads: "Domenigoni Pkwy, Newport Rd", towing_note: "Steep grades and recreational traffic. Boats, RVs, and overheating engines are common." },
       { name: "Downtown Hemet", roads: "Florida Ave, Harvard St, Latham Ave", towing_note: "Stop-and-go traffic + old infrastructure = frequent fender benders and breakdowns." },
@@ -48,7 +48,7 @@ export const cities: CityInfo[] = [
     county: "Riverside",
     population: "3,500",
     description:
-      "Winchester sits between Hemet and Temecula along the 79 corridor — a rural stretch where breakdowns mean long waits. Its unincorporated character means fewer local towing options, making our service even more valuable for residents and people passing through.",
+      "Winchester sits between Hemet and Temecula along the 79 corridor: a rural stretch where breakdowns mean long waits. Its unincorporated character means fewer local towing options, making our service even more valuable for residents and people passing through.",
     landmarks: ["Diamond Valley Lake", "Winchester Creek", "Menifee border"],
     keywords: ["Winchester towing", "towing Winchester CA", "Winchester roadside service"],
     neighborhoods: [
@@ -92,14 +92,14 @@ export const cities: CityInfo[] = [
     name: "East Hemet",
     slug: "east-hemet",
     county: "Riverside",
-    population: "—",
+    population: "N/A",
     description:
       "East Hemet covers the warmer side of town, stretching from Florida Avenue and Stetson Avenue out toward Warren Road. This area has the highest concentration of heat-related breakdowns in the San Jacinto Valley, and we know every block of it.",
     landmarks: ["Hemet Valley Mall", "Stetson Avenue corridor", "Warren Road"],
     keywords: ["East Hemet towing", "towing East Hemet", "East Hemet roadside"],
     neighborhoods: [
       { name: "Florida Ave / Stetson Ave area", roads: "Florida Ave, Stetson Ave", towing_note: "Busiest commercial intersection in East Hemet. Heat-related battery and cooling failures peak here in summer." },
-      { name: "Warren Road corridor", roads: "Warren Rd, Chambers Ave", towing_note: "Long rural stretch with limited services. A breakdown here means waiting — we aim to change that." },
+      { name: "Warren Road corridor", roads: "Warren Rd, Chambers Ave", towing_note: "Long rural stretch with limited services. A breakdown here means waiting: we aim to change that." },
       { name: "Eastside residential", roads: "Lillian St, Johnston Ave, Menlo Ave", towing_note: "Quiet residential streets. Seniors living alone account for most lockout and jump-start calls." },
     ],
   },
@@ -107,7 +107,7 @@ export const cities: CityInfo[] = [
     name: "Valle Vista",
     slug: "valle-vista",
     county: "Riverside",
-    population: "—",
+    population: "N/A",
     description:
       "Valle Vista sits on the western edge of Hemet, a quieter residential pocket along Florida Avenue with citrus groves, older homes, and a large senior population. Breakdowns here are more about daily life than highway emergencies.",
     landmarks: ["Valle Vista Shopping Center", "Stanford Street", "Diamond Valley Lake approach"],
@@ -122,9 +122,9 @@ export const cities: CityInfo[] = [
     name: "Sage",
     slug: "sage",
     county: "Riverside",
-    population: "—",
+    population: "N/A",
     description:
-      "Sage is the rural gateway to Diamond Valley Lake, sitting along Sage Road and Newport Road between Hemet and Winchester. It's a quiet area most of the year, but during fishing and hiking season the traffic spikes — and so do breakdowns.",
+      "Sage is the rural gateway to Diamond Valley Lake, sitting along Sage Road and Newport Road between Hemet and Winchester. It's a quiet area most of the year, but during fishing and hiking season the traffic spikes: and so do breakdowns.",
     landmarks: ["Diamond Valley Lake", "Sage Road", "Newport Road"],
     keywords: ["Sage towing", "towing Sage CA", "Sage roadside assistance"],
     neighborhoods: [
@@ -137,24 +137,24 @@ export const cities: CityInfo[] = [
     name: "Idyllwild",
     slug: "idyllwild",
     county: "Riverside",
-    population: "—",
+    population: "N/A",
     description:
-      "Idyllwild is a mountain community at 5,400 feet in the San Jacinto Mountains. Our coverage here is limited — we can respond to most breakdowns but the mountain roads mean longer response times. For serious accidents, we coordinate with mountain-based tow operators.",
+      "Idyllwild is a mountain community at 5,400 feet in the San Jacinto Mountains. Our coverage here is limited: we can respond to most breakdowns but the mountain roads mean longer response times. For serious accidents, we coordinate with mountain-based tow operators.",
     landmarks: ["Idyllwild Village", "Mount San Jacinto State Park", "Humber Park"],
     keywords: ["Idyllwild towing", "towing Idyllwild", "Idyllwild roadside"],
     neighborhoods: [
       { name: "Idyllwild Village", roads: "CA-243, N Circle Dr, Village Center Dr", towing_note: "Tight village streets with limited parking. A breakdown in town blocks traffic for blocks." },
       { name: "CA-243 corridor", roads: "CA-243", towing_note: "Mountain highway with steep grades and tight curves. Brake failures and overheated engines are common." },
-      { name: "Strawberry Valley / Fern Valley", roads: "CA-243, Fern Valley Rd", towing_note: "Residential areas off the main highway. Remote — our response times are longer here due to winding roads." },
+      { name: "Strawberry Valley / Fern Valley", roads: "CA-243, Fern Valley Rd", towing_note: "Residential areas off the main highway. Remote: our response times are longer here due to winding roads." },
     ],
   },
   {
     name: "Aguanga",
     slug: "aguanga",
     county: "Riverside",
-    population: "—",
+    population: "N/A",
     description:
-      "Aguanga is a remote rural community along the 79 corridor between Temecula and Anza. Our coverage here is limited — we can reach Aguanga for most breakdowns but response times are longer due to the distance and winding mountain roads.",
+      "Aguanga is a remote rural community along the 79 corridor between Temecula and Anza. Our coverage here is limited: we can reach Aguanga for most breakdowns but response times are longer due to the distance and winding mountain roads.",
     landmarks: ["Aguanga General Store", "CA-79", "Vail Lake"],
     keywords: ["Aguanga towing", "towing Aguanga", "Aguanga roadside"],
     neighborhoods: [

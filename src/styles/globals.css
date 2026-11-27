@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@fontsource-variable/archivo";
 
 :root {
   --background: #ffffff;
@@ -12,9 +13,16 @@
   --color-emergency-dark: #b91c1c;
   --color-emergency-light: #fef2f2;
   --color-dark: #181818;
+  --font-display: "Archivo Variable", system-ui, sans-serif;
 }
 
-/* Icon box for service cards — red translucent background, dark red icon */
+/* Display font for headings and buttons: automotive grotesk voice */
+h1, h2, h3, h4, h5, h6, button, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+/* Icon box for service cards: red translucent background, dark red icon */
 .iconbox {
   width: 44px;
   height: 44px;

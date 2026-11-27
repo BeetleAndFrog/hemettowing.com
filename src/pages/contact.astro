@@ -5,14 +5,14 @@ import QuoteForm from "../components/QuoteForm.astro";
 import { breadcrumbSchema, faqSchema } from "../lib/schema";
 
 const faqs = [
-  { q: "Should I call or fill out the form?", a: "For emergencies — breakdowns, accidents, or if you're stranded on the roadside — always call us directly. The phone line rings straight to dispatch and we can get a truck moving immediately. Use the form for non-urgent quotes, scheduling, or general questions." },
-  { q: "How much does towing cost?", a: "It depends on distance, vehicle type, and time of day. Call us for a free quote — we give honest estimates with no hidden fees. Senior and repeat-customer discounts are available." },
-  { q: "Do you work with insurance companies?", a: "Yes. Many major roadside assistance providers cover towing through our partners. Check with your insurance first and let us know the details when you call — we can often bill them directly." },
+  { q: "Should I call or fill out the form?", a: "For emergencies: breakdowns, accidents, or if you're stranded on the roadside: always call us directly. The phone line rings straight to dispatch and we can get a truck moving immediately. Use the form for non-urgent quotes, scheduling, or general questions." },
+  { q: "How much does towing cost?", a: "It depends on distance, vehicle type, and time of day. Call us for a free quote: we give honest estimates with no hidden fees. Senior and repeat-customer discounts are available." },
+  { q: "Do you work with insurance companies?", a: "Yes. Many major roadside assistance providers cover towing through our partners. Check with your insurance first and let us know the details when you call: we can often bill them directly." },
 ];
 ---
 
 <Layout
-  title="Contact Us — Hemet Towing | 24/7 Dispatch"
+  title="Contact Us: Hemet Towing | 24/7 Dispatch"
   description="Contact Hemet Towing for emergency towing or roadside assistance. Available 24/7. Call or fill out our form for a free quote."
   canonical="https://hemettowing.com/contact"
 >
@@ -22,7 +22,7 @@ const faqs = [
   ])} />
   <script type="application/ld+json" set:html={faqSchema(faqs)} />
 
-  <section class="relative text-white py-16 md:py-24 overflow-hidden">
+  <section class="relative text-white py-20 md:py-28 overflow-hidden">
     <div class="absolute inset-0">
       <img src="/images/customer-handoff.webp" alt="" fetchpriority="high" class="w-full h-full object-cover" />
       <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
