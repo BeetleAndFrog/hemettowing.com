@@ -1,75 +1,205 @@
 ---
+import { phone } from "../lib/constants";
 const WEBHOOK_URL = "https://ops.btlfrg.com/webhook/hemet-towing-lead";
+const { mode = "quote", service = "" } = Astro.props;
+const telHref = `tel:${phone.replace(/[^+\d]/g, "")}`;
+const serviceOptions = [
+  "Emergency Towing",
+  "Roadside Assistance",
+  "Long Distance Towing",
+  "Motorcycle Towing",
+  "Heavy Duty Towing",
+];
+const needsVehicle = ["Motorcycle Towing", "Heavy Duty Towing"].includes(service);
 ---
 
-<form class="quote-form space-y-4" data-webhook={WEBHOOK_URL}>
+<form class="quote-form space-y-4" data-webhook={WEBHOOK_URL} data-mode={mode}>
+  <div
+    class="grid grid-cols-2 gap-1 p-1 bg-gray-100 rounded-lg"
+    role="radiogroup"
+    aria-label="How can we help?"
+  >
+    <button
+      type="button"
+      data-mode-btn="emergency"
+      role="radio"
+      aria-checked={mode === "emergency"}
+      class={`rounded-md py-2 px-4 text-sm font-semibold transition ${
+        mode === "emergency" ? "bg-emergency text-white" : "text-gray-700 hover:bg-white"
+      }`}
+    >
+      Emergency
+    </button>
+    <button
+      type="button"
+      data-mode-btn="quote"
+      role="radio"
+      aria-checked={mode === "quote"}
+      class={`rounded-md py-2 px-4 text-sm font-semibold transition ${
+        mode === "quote" ? "bg-emergency text-white" : "text-gray-700 hover:bg-white"
+      }`}
+    >
+      Need a Quote
+    </button>
+  </div>
+
   <p class="quote-error text-red-600 text-sm hidden" role="alert">Something went wrong. Please call us directly.</p>
   <input type="text" name="company" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
-  <div class="grid sm:grid-cols-2 gap-4">
-    <input
-      type="text"
-      name="name"
-      placeholder="Full Name *"
-      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
+
+  <fieldset data-mode-field="emergency" {...(mode === "emergency" ? {} : { hidden: true, disabled: true })}>
+    <label for="quote-emergency-phone" class="block text-sm font-semibold text-gray-700 mb-1">Phone number</label>
+    <div class="flex items-center gap-3">
+      <input
+        type="tel"
+        id="quote-emergency-phone"
+        name="phone"
+        inputmode="tel"
+        autocomplete="tel"
+        required
+        class="flex-1 min-w-0 text-base px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
+      />
+      <a
+        href={telHref}
+        class="shrink-0 inline-flex items-center bg-emergency hover:bg-emergency-dark text-white font-bold py-3 px-6 rounded-lg transition"
+      >
+        Call Now
+      </a>
+    </div>
+    <p class="text-sm text-gray-500 mt-2">24/7 · dispatcher calls you back in minutes. No app needed.</p>
+    <input type="hidden" name="service" value="Emergency Towing" />
+  </fieldset>
+
+  <fieldset data-mode-field="quote" {...(mode === "quote" ? {} : { hidden: true, disabled: true })}>
+    <select
+      name="service"
+      class="w-full text-base px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none bg-white"
       required
-    />
-    <input
-      type="tel"
-      name="phone"
-      placeholder="Phone Number *"
-      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
-      required
-    />
-  </div>
-  <select name="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none bg-white" required>
-    <option>Emergency Towing</option>
-    <option>Roadside Assistance</option>
-    <option>Long Distance Towing</option>
-    <option>Motorcycle Towing</option>
-    <option>Heavy Duty Towing</option>
-  </select>
-  <textarea
-    name="details"
-    placeholder="Your location and details..."
-    rows="3"
-    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
-  ></textarea>
-  <button
-    type="submit"
-    class="w-full bg-emergency hover:bg-emergency-dark text-white font-bold py-3 px-6 rounded-lg transition"
-  >
-    Get a Free Quote
-  </button>
+    >
+      {serviceOptions.map((s) => (
+        <option selected={s === service}>{s}</option>
+      ))}
+    </select>
+    <div class="grid sm:grid-cols-2 gap-4">
+      <input
+        type="text"
+        name="name"
+        placeholder="Full Name *"
+        autocomplete="name"
+        required
+        class="w-full text-base px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
+      />
+      <input
+        type="tel"
+        name="phone"
+        placeholder="Phone Number *"
+        inputmode="tel"
+        autocomplete="tel"
+        required
+        class="w-full text-base px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
+      />
+    </div>
+    <div data-vehicle-wrap class={needsVehicle ? "" : "hidden"}>
+      <input
+        type="text"
+        name="vehicle"
+        placeholder="Vehicle: year/make/model (e.g. 2015 F-350 dually)"
+        class="w-full text-base px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
+      />
+    </div>
+    <textarea
+      name="details"
+      placeholder="Where are you? e.g. Florida Ave & Stetson, Hemet"
+      rows="3"
+      class="w-full text-base px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emergency focus:border-emergency outline-none"
+    ></textarea>
+    <button
+      type="submit"
+      class="w-full bg-emergency hover:bg-emergency-dark text-white font-bold py-3 px-6 rounded-lg transition"
+    >
+      Get a Free Quote
+    </button>
+  </fieldset>
+
+  <fieldset data-mode-field="emergency-submit" {...(mode === "emergency" ? {} : { hidden: true })}>
+    <button
+      type="submit"
+      class="w-full bg-emergency hover:bg-emergency-dark text-white font-bold py-3 px-6 rounded-lg transition"
+    >
+      Send My Number
+    </button>
+  </fieldset>
 </form>
 
 <script>
   document.querySelectorAll<HTMLFormElement>(".quote-form").forEach((form) => {
+    const buttons = Array.from(form.querySelectorAll<HTMLButtonElement>("[data-mode-btn]"));
+    const fieldsets = Array.from(form.querySelectorAll<HTMLFieldSetElement>("[data-mode-field]"));
+    const vehicleWrap = form.querySelector<HTMLDivElement>("[data-vehicle-wrap]");
+    const vehicleInput = form.querySelector<HTMLInputElement>('input[name="vehicle"]');
+    const serviceSelect = form.querySelector<HTMLSelectElement>('select[name="service"]');
+
+    const needsVehicle = (service: string) =>
+      service === "Motorcycle Towing" || service === "Heavy Duty Towing";
+
+    const syncVehicle = () => {
+      if (!vehicleWrap || !vehicleInput) return;
+      const show = needsVehicle(serviceSelect?.value ?? "");
+      vehicleWrap.classList.toggle("hidden", !show);
+      if (!show) vehicleInput.value = "";
+    };
+
+    const setMode = (mode: string) => {
+      form.dataset.mode = mode;
+      buttons.forEach((btn) => {
+        const active = btn.dataset.modeBtn === mode;
+        btn.setAttribute("aria-checked", String(active));
+        btn.classList.toggle("bg-emergency", active);
+        btn.classList.toggle("text-white", active);
+        btn.classList.toggle("text-gray-700", !active);
+        btn.classList.toggle("hover:bg-white", !active);
+      });
+      fieldsets.forEach((fs) => {
+        const active = fs.dataset.modeField?.startsWith(mode) ?? false;
+        fs.hidden = !active;
+        fs.disabled = !active;
+      });
+      syncVehicle();
+    };
+
+    serviceSelect?.addEventListener("change", syncVehicle);
+    buttons.forEach((btn) => btn.addEventListener("click", () => setMode(btn.dataset.modeBtn ?? "")));
+    syncVehicle();
+
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (!form.checkValidity()) return; // disabled (inactive) fields excluded
       const data = new FormData(form);
-      const name = data.get("name");
-      const phone = data.get("phone");
-      const service = data.get("service");
       if (data.get("company")) return; // honeypot
       const webhook = form.dataset.webhook || "";
+      const isEmergency = form.dataset.mode === "emergency";
       try {
         const res = await fetch(webhook, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
-            name,
-            phone,
-            service,
+            name: isEmergency ? "" : data.get("name"),
+            phone: data.get("phone"),
+            service: data.get("service"),
             details: data.get("details") || "",
             page: window.location.pathname,
             timestamp: new Date().toISOString(),
             honeypot: data.get("company") || "",
+            mode: form.dataset.mode,
+            vehicle: data.get("vehicle") || "",
           }),
         });
         if (!res.ok) throw new Error("Bad response");
         const success = document.createElement("div");
+        success.setAttribute("role", "status");
         success.className = "bg-green-50 border border-green-200 text-green-800 rounded-xl p-6 text-center";
-        success.innerHTML = `<p class="font-bold text-lg mb-1">Thanks, ${String(name).replace(/[<>&"]/g, "")}!</p><p class="text-sm">We'll call you back shortly.</p>`;
+        success.innerHTML = isEmergency
+          ? `<p class="font-bold text-lg mb-1">Got it.</p><p class="text-sm">Our dispatcher is calling you right now. Need us sooner? Call (951) 777-9776.</p>`
+          : `<p class="font-bold text-lg mb-1">Thanks!</p><p class="text-sm">We'll call you back shortly.</p>`;
         form.replaceWith(success);
       } catch {
         form.querySelector(".quote-error")?.classList.remove("hidden");
