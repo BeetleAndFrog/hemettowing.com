@@ -27,12 +27,6 @@ export function localBusinessSchema(): string {
       closes: "23:59",
     },
     priceRange: "$$",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "50+",
-      bestRating: "5",
-    },
   });
 }
 
