@@ -1,0 +1,177 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Phone from "../components/Phone.astro";
+import { breadcrumbSchema, faqSchema } from "../lib/schema";
+
+const sections = [
+  {
+    title: "General Questions",
+    faqs: [
+      {
+        q: "Who are you, and are you a national dispatch call center?",
+        a: "No, and that's the point. We're local to Hemet and partner with the valley's most reliable, vetted towing professionals, not a call center routing calls to random trucks. We know Hemet's roads, and we answer our own phone 24/7.",
+      },
+      {
+        q: "Are you licensed and insured?",
+        a: "Yes. Every driver we dispatch is licensed, and all towing work is performed by bonded, insured professionals. Your vehicle is covered from the moment we hook up until it's delivered.",
+      },
+      {
+        q: "Are you really open 24 hours a day, 7 days a week?",
+        a: "Yes. Nights, weekends, and holidays: we never close. There is no extra charge for nights, weekends, or holidays, and emergency calls get priority dispatch around the clock.",
+      },
+      {
+        q: "How fast will you get to me?",
+        a: "In Hemet, the average arrival time is 20 to 30 minutes. Response times vary by city: 15 to 30 minutes in the core valley, 30 to 40 in French Valley and Wildomar, and 35 to 45 in Moreno Valley. Emergency calls and calls from seniors get priority dispatch.",
+      },
+      {
+        q: "What areas do you cover?",
+        a: "Hemet, San Jacinto, Winchester, Menifee, Homeland, East Hemet, Valle Vista, Sage, Romoland, Nuevo & Lakeview, French Valley, Wildomar, and Moreno Valley are all standard coverage. Idyllwild and Aguanga are served on a limited basis: call first for details and an accurate ETA.",
+      },
+      {
+        q: "Can you reach me in Idyllwild or Aguanga?",
+        a: "Usually, yes, but those are limited-coverage areas because the mountain roads and remote terrain need extra equipment and travel time. Call us first: we'll tell you honestly whether we can reach you and how long it will take.",
+      },
+    ],
+  },
+  {
+    title: "Services Questions",
+    faqs: [
+      {
+        q: "Which do I need: towing or roadside assistance?",
+        a: "If your car can be fixed on the spot (jump start, tire change, lockout, fuel delivery), roadside assistance is the right call. If it needs to go to a shop, or it's unsafe where it's parked, you need towing. When in doubt, call: we'll figure it out together.",
+      },
+      {
+        q: "Do you use flatbed trucks?",
+        a: "Yes, for any tow over ten miles, and always for long-distance hauls. A flatbed protects your tires, alignment, and drivetrain. Wheel-lift tows are fine for short local moves, but distance tows are flatbed only, no exceptions.",
+      },
+      {
+        q: "Can you tow my motorcycle?",
+        a: "Yes. Every truck carries a motorcycle rig with soft tie-down straps, wheel chocks, and padded rails, so nothing metal touches your bike's frame or paint. We handle sportbikes, cruisers, touring bikes, and dirt bikes, and motorcycle towing costs the same as a car tow.",
+      },
+      {
+        q: "Do you handle heavy-duty trucks, RVs, and equipment?",
+        a: "Yes. Through our heavy-duty partners we handle Class 3 through Class 8 trucks, construction equipment, fleet vehicles, and RVs, including motorhomes recovered around Diamond Valley Lake. Rotators handle the heaviest jobs.",
+      },
+      {
+        q: "Can you tow long distance to San Diego, LA, or Riverside?",
+        a: "Yes. We regularly tow to any shop, dealership, or residence across Southern California, including San Diego, Orange County, and the Inland Empire. A standard passenger car from Hemet to San Diego runs approximately $350 to $500: you get a firm quote before we hook up.",
+      },
+      {
+        q: "Do you handle accident scenes with multiple vehicles?",
+        a: "Yes. We have multiple trucks available for multi-vehicle collisions, which aren't uncommon on Domenigoni Parkway and the 79. We work directly with Hemet PD and CHP to coordinate the recovery in the order they need.",
+      },
+    ],
+  },
+  {
+    title: "Pricing & Payment",
+    faqs: [
+      {
+        q: "How much does towing cost?",
+        a: "Pricing depends on the type of service, your location, and the distance. Call us for a free quote: you'll get an honest estimate with no hidden fees, and we confirm the price before you're hooked up.",
+      },
+      {
+        q: "Do you charge more at night or on weekends?",
+        a: "No. Rates are the same 24 hours a day, including weekends and holidays. There's no after-hours markup.",
+      },
+      {
+        q: "Do you offer a senior discount?",
+        a: "Yes: 10% off for seniors. Just mention it when you call and we'll apply it. We also flag senior calls for priority dispatch so you're not waiting longer than necessary.",
+      },
+      {
+        q: "Do you take insurance?",
+        a: "We work with all major insurance roadside assistance plans. Check with your provider and give us the details when you call: we can often bill them directly so you don't pay out of pocket.",
+      },
+      {
+        q: "What if my car needs to go to a specific shop in another city?",
+        a: "No problem. Tell us the address when you call. We deliver to dealerships, independent garages, body shops, and private residences anywhere in our range, and distance tows always go on a flatbed.",
+      },
+      {
+        q: "Do you have any hidden fees?",
+        a: "No. You get a firm quote before we start, and the price we quote is the price you pay. No surprise add-ons for mileage, straps, or after-hours calls.",
+      },
+    ],
+  },
+  {
+    title: "Emergency Questions",
+    faqs: [
+      {
+        q: "What should I do while waiting for the tow truck?",
+        a: "Turn on your hazards and stay in your vehicle with your seatbelt on, especially on high-speed roads like the 79. If you're in the car, share your cross streets, landmarks, or GPS coordinates. If you're safe to move to shade or an air-conditioned vehicle, do that instead of standing on the shoulder.",
+      },
+      {
+        q: "My car broke down on the 79 in summer heat: what now?",
+        a: "Turn on your hazards and call us immediately. If it's safe, get everyone out of the car and into shade or an air-conditioned vehicle: the inside of a disabled car can reach 140 degrees fast. If you're a senior or have children or pets with you, tell the dispatcher: we flag those calls for priority response.",
+      },
+      {
+        q: "What if I break down at night on an unlit road?",
+        a: "Hazards on, stay buckled in, and call. Tell us the last landmark or intersection you passed: we know every mile marker on the 79 and the rural stretches of Warren Road and Newport Road. If you have cell service, share your location from a mapping app so we can find you faster.",
+      },
+      {
+        q: "Do you cover the 74 going up the mountain?",
+        a: "Yes, we serve the 74 corridor from Hemet up toward Mountain Center, but response times vary based on how far up the grade you are. The mountain roads need extra equipment and travel time, so call and we'll give you an accurate ETA before we roll.",
+      },
+      {
+        q: "What should I do after an accident?",
+        a: "Call 911 first if anyone is injured or lanes are blocked. Then call us: we coordinate with law enforcement to clear the scene and recover the vehicle once it's safe. We'll also help you work with your insurance on the tow documentation.",
+      },
+      {
+        q: "What if I lose cell service or my call drops?",
+        a: "Text us your location: texts often go through when calls won't, especially in the dead zones on the 79 near Winchester. Or send a link from a mapping app that shares your location. If you can't, stay put and flash your hazards: we know the roads and will keep looking.",
+      },
+    ],
+  },
+];
+
+const allFaqs = sections.flatMap((s) => s.faqs);
+const faqJson = faqSchema(allFaqs);
+const breadcrumbJson = breadcrumbSchema([
+  { name: "Home", href: "/" },
+  { name: "FAQ", href: "/faq" },
+]);
+---
+
+<Layout
+  title="Towing FAQs: Hemet Towing Questions Answered"
+  description="Frequently asked questions about 24/7 towing in Hemet, CA: pricing, service area, flatbed towing, roadside assistance, and emergencies. Call (951) 777-9776 anytime."
+  canonical="https://hemettowing.com/faq"
+>
+  <script type="application/ld+json" set:html={faqJson} />
+  <script type="application/ld+json" set:html={breadcrumbJson} />
+
+  <section class="relative text-white py-20 md:py-28 overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="/images/service-area-hemet.webp" alt="" fetchpriority="high" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 relative">
+      <a href="/" class="text-emergency-light text-sm mb-4 inline-block hover:underline opacity-80 hover:opacity-100 transition">&larr; Back to Home</a>
+      <h1 class="text-3xl md:text-4xl font-bold mt-2 mb-3">Towing FAQ</h1>
+      <p class="text-lg text-gray-300 max-w-2xl">Straight answers about towing, roadside assistance, pricing, and what to do in an emergency in Hemet and the San Jacinto Valley.</p>
+      <div class="mt-6">
+        <Phone variant="hero" />
+      </div>
+    </div>
+  </section>
+
+  <div class="max-w-4xl mx-auto px-4 py-20 md:py-28">
+    {sections.map((section) => (
+      <section class="mb-16 last:mb-0">
+        <h2 class="text-2xl md:text-3xl font-bold mb-6">{section.title}</h2>
+        <div class="space-y-4">
+          {section.faqs.map((faq) => (
+            <div class="bg-white p-5 rounded-xl border border-gray-100">
+              <h3 class="font-semibold text-gray-900 mb-1">{faq.q}</h3>
+              <p class="text-sm text-gray-600">{faq.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <section class="bg-gray-50 p-8 rounded-xl text-center">
+      <h2 class="text-2xl font-bold mb-3">Still Have a Question?</h2>
+      <p class="text-gray-600 mb-6">Call us. A real dispatcher picks up, 24/7: no call center, no runaround.</p>
+      <Phone variant="hero" />
+    </section>
+  </div>
+</Layout>
