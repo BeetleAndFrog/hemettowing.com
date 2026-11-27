@@ -1,0 +1,39 @@
+---
+import { phone, formattedPhone } from "../lib/constants";
+---
+
+<footer class="bg-dark text-gray-400 mt-20">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-8">
+    <div>
+      <a href="/" class="inline-block mb-4">
+        <img src="/logo.png" alt="Hemet Towing" class="h-12 w-auto" />
+      </a>
+      <p class="text-sm leading-relaxed text-gray-400">
+        Hemet's trusted 24/7 towing and roadside assistance service. Fast, professional, and locally owned.
+      </p>
+    </div>
+    <div>
+      <h3 class="text-white font-semibold mb-3">Services</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/emergency-towing" class="text-gray-400 hover:text-white transition">Emergency Towing</a></li>
+        <li><a href="/roadside-assistance" class="text-gray-400 hover:text-white transition">Roadside Assistance</a></li>
+        <li><a href="/long-distance-towing" class="text-gray-400 hover:text-white transition">Long Distance Towing</a></li>
+        <li><a href="/motorcycle-towing" class="text-gray-400 hover:text-white transition">Motorcycle Towing</a></li>
+        <li><a href="/heavy-duty-towing" class="text-gray-400 hover:text-white transition">Heavy Duty Towing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="text-white font-semibold mb-3">Contact</h3>
+      <p class="text-sm">
+        <a href={`tel:${phone}`} class="text-blue-400 hover:text-blue-300">{formattedPhone}</a>
+        <br />
+        24 hours / 7 days a week
+        <br />
+        Serving <a href="/cities/hemet" class="text-blue-400 hover:text-blue-300">Hemet</a>, <a href="/cities/san-jacinto" class="text-blue-400 hover:text-blue-300">San Jacinto</a> &amp; surrounding areas
+      </p>
+    </div>
+  </div>
+  <div class="border-t border-gray-800 text-center py-6 text-xs">
+    &copy; {new Date().getFullYear()} Hemet Towing. All rights reserved. | Locally owned and operated. All services performed by licensed, bonded professionals.
+  </div>
+</footer>
