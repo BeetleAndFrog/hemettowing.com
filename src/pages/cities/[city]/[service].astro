@@ -64,7 +64,7 @@ const s = services.find((x) => x.slug === service)!;
 const detail = serviceDetails[service];
 const cityKey = `${city}:${service}`;
 const cityCopy = cityServiceCopy[cityKey];
-const hero = cityHeroes.find((h) => h.filename === `${city}.png`);
+const hero = cityHeroes.find((h) => h.filename === `${city}.webp`);
 
 const titleBase = s.slug === "roadside-assistance" ? "Roadside Assistance" : s.name;
 const title = `${titleBase} in ${c.name}, CA — 24/7 ${s.name}`;
@@ -89,7 +89,7 @@ const description = `Need ${s.name.toLowerCase()} in ${c.name}? We provide 24/7 
   {hero ? (
     <section class="relative text-white py-16 md:py-24 overflow-hidden">
       <div class="absolute inset-0">
-        <img src={`/images/${hero.filename}`} alt="" class="w-full h-full object-cover" />
+        <img src={`/images/${hero.filename}`} alt="" fetchpriority="high" class="w-full h-full object-cover" />
         <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
       </div>
       <div class="max-w-6xl mx-auto px-4 relative">

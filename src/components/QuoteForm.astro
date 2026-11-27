@@ -3,7 +3,8 @@ const WEBHOOK_URL = "https://ops.btlfrg.com/webhook/hemet-towing-lead";
 ---
 
 <form class="quote-form space-y-4" data-webhook={WEBHOOK_URL}>
-  <p class="quote-error text-red-600 text-sm hidden">Something went wrong. Please call us directly.</p>
+  <p class="quote-error text-red-600 text-sm hidden" role="alert">Something went wrong. Please call us directly.</p>
+  <input type="text" name="company" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
   <div class="grid sm:grid-cols-2 gap-4">
     <input
       type="text"
@@ -49,10 +50,7 @@ const WEBHOOK_URL = "https://ops.btlfrg.com/webhook/hemet-towing-lead";
       const name = data.get("name");
       const phone = data.get("phone");
       const service = data.get("service");
-      if (!name || !phone || !service) {
-        alert("Please fill in all required fields.");
-        return;
-      }
+      if (data.get("company")) return; // honeypot
       const webhook = form.dataset.webhook || "";
       try {
         const res = await fetch(webhook, {
@@ -65,6 +63,7 @@ const WEBHOOK_URL = "https://ops.btlfrg.com/webhook/hemet-towing-lead";
             details: data.get("details") || "",
             page: window.location.pathname,
             timestamp: new Date().toISOString(),
+            honeypot: data.get("company") || "",
           }),
         });
         if (!res.ok) throw new Error("Bad response");
