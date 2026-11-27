@@ -1,6 +1,8 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
 import Phone from "../components/Phone.astro";
+import { asset } from "../lib/assets";
 import QuoteForm from "../components/QuoteForm.astro";
 import { serviceSchema, breadcrumbSchema, faqSchema } from "../lib/schema";
 
@@ -30,7 +32,16 @@ const faqs = [
 
   <section class="relative text-white py-20 md:py-28 overflow-hidden">
     <div class="absolute inset-0">
-      <img src="/images/emergency-night-response.webp" alt="" fetchpriority="high" class="w-full h-full object-cover" />
+      <Image
+        src={asset("emergency-night-response.webp")}
+        alt=""
+        width={1920}
+        widths={[640, 1280, 1920]}
+        sizes="100vw"
+        loading="eager"
+        fetchpriority="high"
+        class="w-full h-full object-cover"
+      />
       <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
     </div>
     <div class="max-w-6xl mx-auto px-4 relative">

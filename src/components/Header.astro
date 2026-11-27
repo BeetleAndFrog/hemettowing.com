@@ -1,5 +1,7 @@
 ---
 import { phone } from "../lib/constants";
+import { Image } from "astro:assets";
+import { asset } from "../lib/assets";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -58,7 +60,15 @@ const navLinks = [
     aria-label="Menu"
   >
     <div class="relative h-44 shrink-0">
-      <img src="/images/customer-handoff.webp" alt="" class="w-full h-full object-cover" />
+      <Image
+        src={asset("customer-handoff.webp")}
+        alt=""
+        width={768}
+        widths={[384, 768]}
+        sizes="(max-width: 767px) 85vw, 0px"
+        loading="lazy"
+        class="w-full h-full object-cover"
+      />
       <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/60 to-dark/20"></div>
       <img src="/logo.png" alt="Hemet Towing" class="absolute top-4 left-4 h-9 w-auto" />
       <button

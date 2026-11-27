@@ -14,11 +14,12 @@ export const cityHeroes: CityHero[] = [
   { filename: "sage.webp", alt: "Branded red Hemet Towing flatbed truck travelling on an open Sage road at golden hour with chaparral and mountain views." },
 ];
 
-// Per-service photos used on city mesh pages (all exist in public/images).
+// Per-service photos used on city mesh pages. Values are filenames in
+// src/assets; resolve with asset() from lib/assets.ts.
 export const servicePhotos: Record<string, string> = {
-  "emergency-towing": "/images/emergency-night-response.webp",
-  "roadside-assistance": "/images/roadside-jumpstart.webp",
-  "long-distance-towing": "/images/flatbed-securement-detail.webp",
-  "motorcycle-towing": "/images/motorcycle-securement.webp",
-  "heavy-duty-towing": "/images/heavy-duty-recovery.webp",
+  "emergency-towing": "emergency-night-response.webp",
+  "roadside-assistance": "roadside-jumpstart.webp",
+  "long-distance-towing": "flatbed-securement-detail.webp",
+  "motorcycle-towing": "motorcycle-securement.webp",
+  "heavy-duty-towing": "heavy-duty-recovery.webp",
 };

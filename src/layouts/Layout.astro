@@ -19,6 +19,9 @@ const fullTitle = title
   ? `${title} | ${SITE_NAME}`
   : "Hemet Towing: 24/7 Emergency Towing in Hemet, CA";
 const canonicalUrl = canonical ?? new URL(Astro.url.pathname, BASE_URL).href;
+// og:image must stay in public/: social scrapers can't read src/assets.
+// src/assets/hemet-towing-branded-hero.webp is the build-time copy; this
+// public/images one is kept solely as the og source.
 const ogImageFull = new URL(ogImage ?? "/images/hemet-towing-branded-hero.webp", BASE_URL).href;
 ---
 

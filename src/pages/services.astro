@@ -1,9 +1,11 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
 import Phone from "../components/Phone.astro";
 import TrustBadges from "../components/TrustBadges.astro";
 import QuoteForm from "../components/QuoteForm.astro";
 import { phone } from "../lib/constants";
+import { asset } from "../lib/assets";
 
 const icons: Record<string, string> = {
   truck: `<svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 16a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h9l3 3h2a2 2 0 012 2v1M8 16a2 2 0 002 2h2m0 0a2 2 0 004 0m-4 0h4m0 0V9l-3-3H5l2 8h3l1-3h3l2 4h1a2 2 0 002-2v-3" /></svg>`,
@@ -16,7 +18,7 @@ const icons: Record<string, string> = {
 const serviceList = [
   {
     slug: "emergency-towing",
-    photo: "/images/emergency-night-response.webp",
+    photo: "emergency-night-response.webp",
     icon: "truck",
     title: "Emergency Towing",
     tagline: "Available 24/7: we respond to accidents, breakdowns, and roadside emergencies immediately.",
@@ -26,7 +28,7 @@ const serviceList = [
   {
     slug: "roadside-assistance",
     icon: "wrench",
-    photo: "/images/roadside-jumpstart.webp",
+    photo: "roadside-jumpstart.webp",
     title: "Roadside Assistance",
     tagline: "Flat tires, dead batteries, lockouts, and fuel delivery: we handle it all.",
     desc: "Not every problem needs a tow. Our roadside assistance service gets you back on the road fast without moving your vehicle. Dead batteries in the Hemet summer heat, flat tires on Domenigoni Parkway, and lockouts at the grocery store: these are our most common calls, and we resolve most of them in under 30 minutes.",
@@ -35,7 +37,7 @@ const serviceList = [
   {
     slug: "long-distance-towing",
     icon: "route",
-    photo: "/images/flatbed-securement-detail.webp",
+    photo: "flatbed-securement-detail.webp",
     title: "Long Distance Towing",
     tagline: "Need a tow across town or across the state? Our flatbeds handle any distance.",
     desc: "Whether you need your car taken to a specialist shop in Riverside or transported to a new home in San Diego, our long-distance towing service covers it all. We use modern flatbed trucks that protect your vehicle and professional drivers who know the best routes through Southern California.",
@@ -44,7 +46,7 @@ const serviceList = [
   {
     slug: "motorcycle-towing",
     icon: "bike",
-    photo: "/images/motorcycle-securement.webp",
+    photo: "motorcycle-securement.webp",
     title: "Motorcycle Towing",
     tagline: "Specialized motorcycle towing with soft straps and wheel chocks. Your bike stays safe.",
     desc: "Your motorcycle is more than a vehicle, and we treat it that way. Our specialized motorcycle towing uses soft tie-down straps, wheel chocks, and proper positioning: no scratched paint, no bent handlebars. We handle sportbikes, cruisers, touring bikes, and dirt bikes across Hemet and beyond.",
@@ -53,7 +55,7 @@ const serviceList = [
   {
     slug: "heavy-duty-towing",
     icon: "box",
-    photo: "/images/heavy-duty-recovery.webp",
+    photo: "heavy-duty-recovery.webp",
     title: "Heavy Duty Towing",
     tagline: "Class 3-8 trucks, equipment, and commercial vehicles. We have the right rig for the job.",
     desc: "Commercial breakdowns need commercial-grade equipment. We partner with heavy-duty operators who run rotator wreckers and heavy flatbeds capable of handling Class 3-8 trucks, construction equipment, fleet vehicles, and RVs. When a delivery truck goes down on the 79 or a piece of equipment needs moving between job sites, we've got the right rig.",
@@ -79,7 +81,16 @@ const collectionSchema = JSON.stringify({
 
   <section class="relative text-white py-20 md:py-28 overflow-hidden">
     <div class="absolute inset-0">
-      <img src="/images/customer-handoff.webp" alt="" fetchpriority="high" class="w-full h-full object-cover" />
+      <Image
+        src={asset("customer-handoff.webp")}
+        alt=""
+        width={1920}
+        widths={[640, 1280, 1920]}
+        sizes="100vw"
+        loading="eager"
+        fetchpriority="high"
+        class="w-full h-full object-cover"
+      />
       <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
     </div>
     <div class="max-w-6xl mx-auto px-4 relative">
@@ -103,9 +114,12 @@ const collectionSchema = JSON.stringify({
         >
           <div class="grid md:grid-cols-2 gap-6 md:gap-12 md:[direction:ltr] items-center">
             <div class="rounded-xl overflow-hidden aspect-[4/3]">
-              <img
-                src={svc.photo}
+              <Image
+                src={asset(svc.photo)}
                 alt={svc.title}
+                width={1280}
+                widths={[640, 1024, 1280]}
+                sizes="(min-width: 768px) 50vw, 100vw"
                 loading="lazy"
                 class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
               />

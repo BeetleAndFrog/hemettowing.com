@@ -3,10 +3,12 @@ import Layout from "../../layouts/Layout.astro";
 import Phone from "../../components/Phone.astro";
 import QuoteForm from "../../components/QuoteForm.astro";
 import TrustBadges from "../../components/TrustBadges.astro";
+import { Image } from "astro:assets";
 import { cities, findCity, services, responseZone } from "../../lib/cities";
 import { phone } from "../../lib/constants";
 import { breadcrumbSchema, faqSchema } from "../../lib/schema";
 import { cityHeroes } from "../../lib/city-heroes";
+import { asset } from "../../lib/assets";
 
 export function getStaticPaths() {
   return cities.map((c) => ({ params: { city: c.slug } }));
@@ -44,7 +46,7 @@ const title = `Towing in ${c.name}, CA: 24/7 Local Tow Truck Service`;
 const description = `Need towing in ${c.name}, CA? We provide 24/7 emergency towing, roadside assistance, and recovery services throughout ${c.name} and the San Jacinto Valley. Call ${phone}.`;
 ---
 
-<Layout title={title} description={description} canonical={`https://hemettowing.com/cities/${city}`} ogImage={hero ? `/images/${hero.filename}` : undefined}>
+<Layout title={title} description={description} canonical={`https://hemettowing.com/cities/${city}`}>
   <script type="application/ld+json" set:html={breadcrumbSchema([
     { name: "Home", href: "/" },
     { name: `${c.name}, CA`, href: `/cities/${city}` },
@@ -54,7 +56,16 @@ const description = `Need towing in ${c.name}, CA? We provide 24/7 emergency tow
   {hero ? (
     <section class="relative text-white py-20 md:py-28 overflow-hidden">
       <div class="absolute inset-0">
-        <img src={`/images/${hero.filename}`} alt="" fetchpriority="high" class="w-full h-full object-cover" />
+        <Image
+          src={asset(hero.filename)}
+          alt={hero.alt}
+          width={1920}
+          widths={[640, 1280, 1920]}
+          sizes="100vw"
+          loading="eager"
+          fetchpriority="high"
+          class="w-full h-full object-cover"
+        />
         <div class="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/85 to-gray-900/70"></div>
       </div>
       <div class="max-w-6xl mx-auto px-4 relative">
