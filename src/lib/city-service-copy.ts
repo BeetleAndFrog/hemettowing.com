@@ -760,4 +760,389 @@ export const cityServiceCopy: Record<string, CityServiceCopy> = {
       { q: "Do you handle commercial truck breakdowns on the 79 corridor?", a: "Yes, including delivery trucks and semis. We clear them fast with CHP coordination when needed, because there's no alternate route through Aguanga." },
     ],
   },
+
+  // ─── ROMOLAND ────────────────────────────────────────────
+
+  "romoland:emergency-towing": {
+    hook: "Romoland sits right on the Menifee and Perris border where the 74 (Newport Road) meets the 215 corridor, and that rail line through the village backs up crossings at almost every commute. When an accident happens on Newport Road at rush hour, you need a tow that knows the shortcuts around the slow trains.",
+    content: [
+      "The Newport Road corridor is the top emergency zone in Romoland. Trucks heading between the 215 and the farms east of town, commuters cutting through on the 74, and locals crossing to Menifee Rd all funnel through the same two-lane stretches, and when something stops mid-corridor, both directions back up fast. We respond to these calls from our base on the 79 corridor side of the valley, using Antelope Rd and Morgan Rd to approach around the rail crossings that can trap other tow trucks.",
+      "The rail line through Romoland Village adds a hazard most cities don't have: slow trains that close crossings on Newport Rd and Menifee Rd with almost no warning. A breakdown trapped on the wrong side of a closed crossing turns a ten minute response into forty, so our dispatchers track crossing status on these calls. We stage on the caller's side of the tracks whenever possible, and we tell drivers exactly which crossing is open before we send a truck that way.",
+      "The mix of new subdivisions and rural horse properties means emergency calls here come in two flavors: commuter accidents at the Newport and Ellis Ave intersections, and farm-adjacent incidents on Maple St and San Jacinto Ave where a truck or trailer is blocking a narrow road. Both get the same priority, and both are handled by drivers who know which streets are paved, which shoulders can hold a truck, and which gates open onto the rural lots.",
+    ],
+    localAngle: "Romoland is small but sits on two heavy corridors at once: the 74 through town and the 215 along its west edge. Its rail crossings, mixed suburban and rural layout, and growing subdivision traffic make it one of the trickiest places in our coverage area to reach quickly, which is exactly why we plan the routes in advance.",
+    faqs: [
+      { q: "How fast can you get to an accident on Newport Road in Romoland?", a: "From our valley base, 20 to 30 minutes depending on rail crossings. We route around the tracks on Antelope Rd or Morgan Rd when a crossing is closed, and we'll tell you which crossing is open when we call back." },
+      { q: "What if I break down on the wrong side of a closed train crossing?", a: "Tell the dispatcher you're near the tracks on Newport Rd or Menifee Rd. We'll verify which crossing is open and approach from your side so you're not waiting for the train to clear." },
+      { q: "Do you handle accidents at the Ellis Ave and Newport Road crossing?", a: "Yes, that intersection is one of our most frequent Romoland calls. We coordinate with the driver and any responding officer to clear the vehicle without blocking the crossing itself." },
+    ],
+  },
+
+  "romoland:roadside-assistance": {
+    hook: "Romoland mixes a long commute corridor with rural lots and horse properties, so the roadside calls are as varied as the zoning: dead batteries at the school run, flat tires from construction debris on the new subdivision roads, and farm trucks that need a boost at 5 AM.",
+    content: [
+      "Dead batteries around Betty Close Park and the surrounding family streets are the most frequent type of Romoland roadside call. School drop-offs at Romoland Elementary, park runs in the afternoon heat, and commuter cars that sit all day in the sun all drain batteries that were already marginal after a valley summer. We carry heavy-duty jump packs on every truck and resolve most of these in well under fifteen minutes.",
+      "Construction debris is the big tire killer in Romoland right now. New subdivisions are going up alongside the older rural lots, and the trucks hauling building material drop screws, nails, and rebar scraps on Maple St, San Jacinto Ave, and the unpaved shoulders of Morgan Rd. A flat from debris is rarely patchable on a road shoulder, so we carry spares for common sizes and we'll tow you to a tire shop in Menifee or Perris when the tire is beyond saving.",
+      "Farm and ranch traffic adds a third category: hay trucks, horse trailers, and aging farm trucks that need boost or fuel on the back roads around the village. These calls often come in at dawn or after dark, on unlit stretches where the driver can't see much. We flag them as priority because an unlit disabled vehicle on a rural road is a real hazard, and our drivers know how to set up warning triangles and flares before starting work.",
+    ],
+    localAngle: "Romoland is a border town in every sense: the Menifee and Perris city lines cut through it, the 74 and 215 corridors frame it, and new construction meets old farm roads inside its limits. That mix means our roadside drivers have to carry everything from a jump pack to a farm jack, and they do.",
+    faqs: [
+      { q: "Can you jump-start a car at Betty Close Park or the school?", a: "Yes, and those are some of our most common Romoland calls. Our jump packs handle anything from a compact car to a full-size truck, and we're usually done in under fifteen minutes." },
+      { q: "What if my tire is destroyed by construction debris on the new subdivision roads?", a: "We'll assess it on scene. Minor punctures get plugged or patched; destroyed tires get a spare from our truck or a tow to the nearest tire shop in Menifee or Perris." },
+      { q: "Do you help with farm trucks and horse trailers too?", a: "Yes. We boost, fuel, and repair farm trucks on the rural Romoland roads, and we can handle horse trailer tire and axle issues with the right gear on board." },
+    ],
+  },
+
+  "romoland:long-distance-towing": {
+    hook: "Romoland sits where the 74 meets the 215, with the 60 only minutes north: three corridors that carry commuters toward Perris, Riverside, Menifee, and the whole Inland Empire. When a trip out of town ends in a breakdown, we can take the vehicle the rest of the way.",
+    content: [
+      "The most common long-distance tow out of Romoland follows the 215 north toward Riverside and the 60 connection beyond. Commuters who live on Newport Rd and work in Riverside or the 60 corridor break down on the way in or the way home, usually on the freeway itself or just off the ramps. We recover these from the freeway shoulder quickly, then flatbed the car back to a shop in Perris, Riverside, or the driver's own mechanic in Romoland or Menifee.",
+      "The 74 east through the valley is the second route: drivers headed to Hemet, San Jacinto, or the mountain connections beyond who lose a car on the rural stretch between Romoland and the valley. That corridor has long gaps with no services and spotty cell coverage, so a breakdown there means a tow of twenty to thirty miles before the car reaches a real shop. We flatbed every tow over ten miles, which protects the tires, alignment, and drivetrain on those long rural hauls.",
+      "We also transport vehicles in from Romoland's new subdivisions: private-party sales, trade-ins bound for dealerships in Menifee and Perris, and the occasional classic car moving between collectors. These planned moves get scheduled around our existing routes so the customer pays for the distance, not for a dedicated round trip.",
+    ],
+    localAngle: "Romoland's position at the 74 and 215 junction makes it a natural staging point for long-distance work in three directions: north to Riverside, east into the San Jacinto Valley, and south toward Temecula. Most of those routes pass rural stretches with no services, so we flatbed and document every long haul.",
+    faqs: [
+      { q: "How much does it cost to tow from Romoland to Riverside?", a: "For a standard passenger car, approximately $200 to $350 depending on the exact route and whether the car is on the 215 or a surface street. Firm quote before we hook up, always." },
+      { q: "Can you tow a broken-down car from the 74 east of Romoland back to a local shop?", a: "Yes. We'll bring it back to your mechanic in Romoland, Menifee, or Perris, or deliver it to any shop you name along the corridor. Flatbed for anything over ten miles." },
+      { q: "Do you handle vehicle delivery for private sales?", a: "Yes, including cars sold between Romoland and the surrounding cities. Full insurance, photo documentation before and after, and scheduling that fits our existing routes." },
+    ],
+  },
+
+  "romoland:motorcycle-towing": {
+    hook: "Romoland's back roads: Morgan Rd, Maple St, and the rural stretches between the new subdivisions: are quiet enough for riders and straight enough to tempt speed. But the horse properties and construction trucks leave sand, gravel, and debris across the pavement, and a bike down on those roads has no shoulder to spare.",
+    content: [
+      "The rural connector roads around Romoland are where we handle most local motorcycle calls. Maple St and San Jacinto Ave carry farm traffic, construction trucks, and the occasional horse trailer, all of which drag material onto the asphalt. A rider following too close or crossing the center line in a curve can hit gravel or sand and go down before they know what happened. We recover those bikes with soft straps, wheel chocks, and padded rails: no metal touches the paint or frame, even on a downed bike with body damage.",
+      "Riders commuting through on the 74 or the 215 also account for a share of calls, usually mechanical rather than crash related. Valley heat and long highway miles punish cooling systems on older bikes, and a bike that overheats on the 74 between Romoland and Perris is stranded with no services nearby. We carry a motorcycle-specific jump pack and a full tie-down kit on every truck, so the first responding driver can handle the recovery without a specialty vehicle.",
+      "The mix of new development and old farm roads means riding conditions change month to month here. A road that was smooth gravel a year ago is now a construction entrance with rebar and loose dirt, and a quiet lane can become a detour route overnight. We keep our riders informed through local riding groups and adjust our approach on known trouble spots, and when a rider calls from a location we haven't seen recently, we ask for landmarks before dispatching.",
+    ],
+    localAngle: "Romoland's riding is split between the long 74 and 215 corridors and the short rural connectors through the village. Both share one problem: debris from farm and construction traffic that a city rider never expects, which is why our motorcycle recoveries here are as much about careful loading as fast response.",
+    faqs: [
+      { q: "Do you charge extra to tow a motorcycle from a Romoland back road?", a: "No. Same base rate as a passenger car, and soft straps, chocks, and padded rails are standard on every truck." },
+      { q: "What if my bike went down on gravel near the new subdivisions?", a: "We'll secure it with extra padding and auxiliary straps as needed and document all damage for your insurance. If it won't roll straight, our winch and tilting bed load it in any condition." },
+      { q: "Can you help a bike that overheated on the 74 between Romoland and Perris?", a: "Yes. We carry coolant and a motorcycle jump pack, and if the bike won't restart, we'll flatbed it to your shop in Menifee, Perris, or back in Romoland." },
+    ],
+  },
+
+  "romoland:heavy-duty-towing": {
+    hook: "Romoland's border position puts it on the truck routes between the 215 and the farms to the east, with construction trucks for the new subdivisions sharing the two-lane roads with hay haulers and horse trailers. A heavy breakdown here blocks the only road through town.",
+    content: [
+      "The 215 corridor along Romoland's west edge carries the region's heaviest through traffic: semis between Perris and the 60, concrete and gravel haulers from the pits to the north, and delivery trucks serving the Menifee and Temecula markets. When a big rig breaks down on the 215 near Romoland, the ramp backups affect both directions and every surface street around the interchange. We clear these with priority, coordinating with CHP when lanes are blocked and using our rotator and heavy-duty fleet for the recovery.",
+      "Construction equipment moving to and from Romoland's new subdivisions is the fastest-growing heavy-duty category here. Excavators, dump trucks, and mini-loaders travel the narrow roads between sites on Newport Rd, Morgan Rd, and Maple St, and when a piece fails mid-route, it blocks the road completely. These recoveries usually need a low-boy trailer and careful rigging rather than a standard wheel-lift, and our heavy-duty operators plan the route before they move anything, because a loaded low-boy on an unpaved shoulder is a second recovery waiting to happen.",
+      "Farm and ranch heavy work remains steady: hay trucks, livestock trailers, and aging farm equipment on the rural lots around the village. Livestock trailer failures are handled as animal emergencies first, with ventilation and calm prioritized, and hay truck recoveries scheduled around the load. We've pulled hay trucks out of soft shoulders on San Jacinto Ave and recovered horse trailers from driveways too narrow for a standard rig, and our operators treat every one as a load that has to be secured right the first time.",
+    ],
+    localAngle: "Romoland heavy-duty work comes in three streams: 215 freeway semis, construction equipment for the subdivisions, and farm traffic on the rural roads. All three block the only corridors through town when they fail, so we plan approaches that avoid the rail crossings and soft shoulders that can trap a loaded rig.",
+    faqs: [
+      { q: "Can you handle a semi breakdown on the 215 near Romoland?", a: "Yes. We have rotators and heavy-duty tow trucks for Class 8 tractors and trailers, and we coordinate with CHP when lanes are blocked. Priority dispatch for freeway calls." },
+      { q: "What if a dump truck or excavator breaks down on a subdivision road?", a: "We'll bring a low-boy and rigging, assess the access and ground conditions first, and recover it without damaging the road or the equipment. Route planning comes before anything moves." },
+      { q: "Do you recover livestock trailers from the rural roads?", a: "Yes, with operators who understand livestock handling. Animal welfare comes first, then the recovery, and we coordinate with the property owner on access." },
+    ],
+  },
+
+  // ─── NUEVO & LAKEVIEW ────────────────────────────────────
+
+  "nuevo-lakeview:emergency-towing": {
+    hook: "The Ramona Expressway through Nuevo and Lakeview carries commuters, farm trucks, and weekend boats and RVs all on two lanes with thin shoulders. When something stops out here, everyone behind it stops too, and there's no shoulder wide enough to wait on.",
+    content: [
+      "The Ramona Expressway corridor is the spine of this area and our most frequent emergency zone here. Commuters running between Perris, Moreno Valley, and the San Jacinto Valley share the road with farm equipment moving between fields, and the speed differential is dangerous. Rear-end collisions, sudden stops for tractors, and disabled vehicles in the travel lane all generate calls along this stretch, and we clear them with the same priority as any city emergency because a stopped car on the Expressway is a multi-vehicle accident waiting to happen.",
+      "Lake Perris recreation traffic turns the Expressway into a lake road on summer weekends. Boats and RVs overheating on the approach, trailers throwing tires, and drivers unfamiliar with the corridor all create hazards that peak Saturday and Sunday afternoons. We respond to the lake approach roads: Davis Rd and the launch area access: with boats and trailers in mind, and we can recover a boat and its trailer together so the weekend isn't over for the family stuck on the shoulder.",
+      "The unincorporated stretches through Nuevo and Lakeview are unlit for miles at a time. A breakdown after dark on Nuevo Rd or the quieter parts of the Expressway leaves a driver in complete darkness with oncoming traffic that won't see them until the last second. We treat every nighttime call here as a high-priority response and coach the caller on staying safe in the vehicle with seatbelts on until the truck arrives.",
+    ],
+    localAngle: "Nuevo and Lakeview are unincorporated, so there's no city fleet and no local tow operation: dispatch comes from the valley or Perris. That makes us the reliable option for a corridor that combines commuter speed, farm traffic, and lake recreation on two lanes with no alternates.",
+    faqs: [
+      { q: "How fast can you get to an accident on the Ramona Expressway near Nuevo?", a: "20 to 30 minutes from dispatch, depending on which end of the corridor you're on. We stage drivers in the area during peak commute and lake weekends to cut that down." },
+      { q: "What if I break down on the Expressway at night?", a: "Stay in your vehicle with your seatbelt on, hazards on, and call us. Tell the dispatcher the nearest cross street or mile marker and we'll find you. We flag night calls on the Expressway as priority." },
+      { q: "Do you handle boat and trailer breakdowns on the lake approach?", a: "Yes. We recover boat trailers, including tire failures and axle issues, and we can take the boat and trailer together to a shop or back to the owner's home." },
+    ],
+  },
+
+  "nuevo-lakeview:roadside-assistance": {
+    hook: "Life in Nuevo and Lakeview runs on aging farm trucks, commuter cars, and weekend trailers, and the roads they run have no services for miles. A dead battery here isn't a trip to the corner store: it's a call to us.",
+    content: [
+      "Flat tires from field debris are the constant in this area. Farm equipment, construction trucks, and the occasional loose load drop metal and rubber on the Expressway and the country roads, and both Nuevo Rd and the farm lanes around Lakeview collect it. A tire that picks up debris on a two-lane road usually fails completely before the driver can stop, and the shoulder may not be wide enough for a safe change. We carry spares for common sizes and plug-and-patch gear, and we'll tow to a tire shop in Perris or San Jacinto when the tire is beyond repair.",
+      "Dead batteries cluster around the Lake Perris launch areas and the school runs. Cars that sit in the sun while their owners fish or paddle, RVs parked for the day, and boats with drained house batteries all need boosts, and our jump packs handle everything from a compact car to a diesel truck. Battery calls peak on summer weekends at the lake and on weekday mornings in the residential streets around Nuevo.",
+      "Overheating on the Ramona Expressway is seasonal but severe. Farm trucks working the fields, boats and RVs climbing toward the lake, and commuter cars with aging cooling systems all struggle in valley summer heat, and the corridor has no services between the towns. We carry coolant and basic diagnostic tools, and when a car overheats on the Expressway we check for steam, coolant level, and belt issues before deciding whether it's a roadside fix or a flatbed to a shop.",
+    ],
+    localAngle: "The Nuevo and Lakeview area has no gas station row, no auto parts store, and no dealership within easy reach: just farms, the lake, and two-lane roads. Every roadside call out here is a priority because there is no plan B for the driver, and our coverage treats it that way.",
+    faqs: [
+      { q: "Can you boost a boat or RV battery at Lake Perris?", a: "Yes, including house batteries and diesel trucks. Our heavy-duty jump packs handle it. If the battery is dead from sitting, we'll test it on scene and recommend replacement if it won't hold a charge." },
+      { q: "What if I get a flat tire on the Expressway with no spare?", a: "Don't walk anywhere. Call us and we'll assess it: patchable punctures get plugged on scene, and destroyed tires get a spare from our truck or a tow to a shop in Perris or San Jacinto." },
+      { q: "Do you do lockouts on the rural roads?", a: "Yes, all makes and models. If you're locked out after dark on a country road, tell the dispatcher: we flag rural night lockouts as priority because there's nowhere safe to wait." },
+    ],
+  },
+
+  "nuevo-lakeview:long-distance-towing": {
+    hook: "The Ramona Expressway runs the length of this area, connecting Perris and Moreno Valley to the San Jacinto Valley with miles of farmland between. When a car fails on that stretch, the next shop is thirty minutes away in either direction.",
+    content: [
+      "The most common long-distance tow out of Nuevo and Lakeview follows the Expressway west to Perris and Moreno Valley, where the nearest real repair shops and dealerships are. Commuters who live on the farm roads and work in the warehouse district make this run daily, and breakdowns happen at both ends of the day. We flatbed every tow over ten miles, which protects tires, alignment, and drivetrain on the long haul, and we can deliver the car to a shop in Perris, Moreno Valley, or anywhere the driver chooses.",
+      "Eastbound tows over the pass toward San Jacinto and Hemet are the second stream: lake visitors, farm families, and commuters whose cars fail on the rural side of the corridor. The Expressway east of Nuevo narrows and the services thin out, so a breakdown there is a genuine long-distance recovery. We know the safe pull-off spots and the mile markers on this stretch, and our drivers use them to stage the recovery without blocking the two-lane road.",
+      "Vehicle delivery work rounds out the mix: private-party sales between the farm communities and the cities, trade-ins going to dealerships in Perris and Moreno Valley, and the occasional classic car or farm truck moving to a new owner. We schedule these around existing routes to keep the cost down, and every transport is insured and photo-documented before and after loading.",
+    ],
+    localAngle: "Nuevo and Lakeview sit in the middle of the Expressway corridor with thirty minutes of farmland on each side before real services. Long-distance towing here is the rule, not the exception, and our flatbed fleet and route knowledge make the difference between a clean recovery and a second breakdown.",
+    faqs: [
+      { q: "How much does it cost to tow from Nuevo to Perris?", a: "For a standard passenger car, approximately $200 to $300 depending on the exact pickup point. Firm quote before we hook up, always, and flatbed for anything over ten miles." },
+      { q: "Can you tow a car from the Expressway east of Nuevo to San Jacinto?", a: "Yes. We run that route regularly and know the safe staging points. Your car goes on a flatbed and we deliver to your shop or home anywhere in the valley." },
+      { q: "Do you transport vehicles for private sales from this area?", a: "Yes. Full insurance, photo documentation, and scheduling around our existing routes so you pay for the distance, not a dedicated round trip." },
+    ],
+  },
+
+  "nuevo-lakeview:motorcycle-towing": {
+    hook: "Riders use the Ramona Expressway to cross the valley and the farm roads around Lake Perris for weekend loops, and both carry debris, sand, and farm traffic that a city rider never expects. When a bike goes down out here, help is miles away.",
+    content: [
+      "The Expressway through Nuevo and Lakeview is where we handle most motorcycle recoveries in the area, and most are mechanical: overheating, electrical failures, and flats from debris rather than crashes. Farm traffic drags material onto the pavement, and the heat shimmer on the asphalt punishes bikes with marginal cooling. We carry a motorcycle jump pack and full tie-down kit on every truck, so whichever driver is closest handles the recovery without waiting for a specialty vehicle.",
+      "The farm roads around Lakeview: Lakeview Ave, San Jacinto Ave, and the lanes between the fields: are popular with riders for their quiet and their curves, but they're unlit, unpaved at the edges, and crossed by irrigation runoff that slicks the surface. Sand and gravel collect where the pavement meets the dirt, and a rider who clips the edge can go down on a road with no traffic to help. We recover downed bikes from these roads with extra care: padding, auxiliary straps, and documentation for insurance if the bike was damaged in the fall.",
+      "Lake traffic creates its own pattern: riders towing nothing but a weekend trip to Lake Perris, using the same two-lane approach as the boats and RVs. A bike that overheats or blows a tire on Davis Rd or the launch approach is in the middle of mixed traffic that includes trailers and farm trucks. We clear these fast, hold traffic while we load, and offer the rider a seat to a safe meeting point while the bike is transported.",
+    ],
+    localAngle: "Motorcycle riding in Nuevo and Lakeview is rural riding: long Expressway stretches, unlit farm roads, and lake traffic sharing two lanes. The debris and heat here fail bikes faster than city streets, and the isolation means our call is almost always the only help coming, so we treat it that way.",
+    faqs: [
+      { q: "Do you charge extra for motorcycle towing on the Expressway?", a: "No. Same base rate as a passenger car, and soft straps, wheel chocks, and padded rails are standard on every truck." },
+      { q: "What if my bike went down on a gravel edge on the farm roads?", a: "We'll secure it with extra padding and auxiliary straps, document the damage for insurance, and deliver it to your shop in Perris, San Jacinto, or anywhere you choose." },
+      { q: "Can you help if my bike overheats on the way to Lake Perris?", a: "Yes. We carry coolant and a motorcycle jump pack, and if it won't restart, we'll flatbed it to your shop. Riders get a ride to a safe meeting point while their bike is loaded." },
+    ],
+  },
+
+  "nuevo-lakeview:heavy-duty-towing": {
+    hook: "Farms, the lake, and the warehouses to the west put heavy trucks on the Ramona Expressway every day: hay haulers, equipment movers, and semis running between Perris and the valley. When one fails on that two-lane corridor, the whole area backs up.",
+    content: [
+      "Farm equipment is the defining heavy-duty call in Nuevo and Lakeview. Tractors, combines, and implements move between fields on the Expressway and the farm roads during planting and harvest, and a mechanical failure on a fifteen-foot-wide machine blocks the entire road with no alternate route. We recover these with heavy-duty rotators and low-boy trailers, coordinating with the farm owners on access and with the county when a lane closure is needed. A slow, careful recovery is the only kind that works out here: a stuck tow truck on a soft farm shoulder makes things worse, so we scout the ground before committing.",
+      "Hay trucks and livestock trailers are the second stream, and livestock failures are handled as animal emergencies first: ventilation, calm, and the shortest safe time on the road. Hay trucks that break down on the Expressway block the corridor that carries lake traffic and agriculture together, and we schedule the recovery around the load and the road. Our operators know which shoulders are solid and which are soft, and they position the rig accordingly.",
+      "Heavy equipment moving to and from construction and the warehouse district to the west rounds out the work: excavators and dump trucks traveling between sites on the Expressway, and the occasional semi serving the farms. These calls often come from the corridor's narrowest stretches, and we plan the approach before we dispatch: where to stage, where to turn a loaded low-boy, and which gate or yard the equipment needs to reach.",
+    ],
+    localAngle: "Heavy-duty work in Nuevo and Lakeview is defined by the two-lane Expressway and the soft farm shoulders around it: no alternates, limited staging, and every recovery affecting farm, lake, and commuter traffic at once. Our operators scout the ground first and plan the route before anything moves.",
+    faqs: [
+      { q: "Can you recover a tractor or combine from a farm road?", a: "Yes. We bring rotators and low-boys, assess gate access and ground conditions first, and coordinate with the farm owner. We don't risk a soft shoulder without scouting it." },
+      { q: "What if a hay truck is blocking the Expressway?", a: "We clear it with priority and coordinate with the county if lanes are blocked. The load is secured and documented, and the truck is delivered to a yard or shop you choose." },
+      { q: "Do you handle livestock trailer breakdowns?", a: "Yes, with operators who understand livestock handling. Animal welfare comes first: ventilation, calm, and the shortest safe time on the road, then the recovery." },
+    ],
+  },
+
+  // ─── FRENCH VALLEY ───────────────────────────────────────
+
+  "french-valley:emergency-towing": {
+    hook: "French Valley is growing faster than its roads: new subdivisions feed thousands of commuters onto French Valley Parkway and Winchester Road every rush hour, and the ramps toward the 15 and Temecula back up when anything goes wrong. When an accident happens here, the whole corridor feels it.",
+    content: [
+      "French Valley Parkway is the spine of the area and our most frequent emergency zone: a fast divided highway carrying commuters between the subdivisions and the 15, with rush-hour rear-end crashes at the Thompson Rd and Winchester Rd intersections the most common call. The speed differential between commuters and the farm traffic that still uses the corridor creates sudden stops, and a fender bender in the left lane at 5 PM becomes a multi-car incident in minutes. We respond with lights on and coordinate with the driver and any responding officer to clear the travel lanes first.",
+      "Winchester Road between Temecula and the valley is the second corridor, and its mix of commuters, tractors, and construction trucks keeps us busy at both ends of the day. Slow-moving farm equipment and fast commuter traffic share a road with no center turn lane for miles, so passing attempts and sudden braking cause accidents that block the only route through. We know the pull-off points on this stretch and stage our recovery to keep traffic moving past the scene.",
+      "The Keller Road corridor and the airport area generate their own calls: ranch traffic, hangar-home residents, and the occasional slow-moving aircraft crossing a road. Keller Rd is rural with blind curves and dust from the farms, and an accident there affects access to the airport and multiple properties. We handle these with the same priority as the freeway-adjacent calls, because a blocked rural road in French Valley has no easy detour.",
+    ],
+    localAngle: "French Valley's growth has outpaced its road network: fast parkways, rural two-lanes, and one airport corridor all feed the same commuter traffic. We know which intersections back up at which hour, and we route our trucks around the congestion instead of through it.",
+    faqs: [
+      { q: "How fast can you get to an accident on French Valley Parkway?", a: "15 to 25 minutes from dispatch, faster during peak commute when we stage a driver in the area. We route around the rush-hour congestion on Winchester Rd to get to you." },
+      { q: "What if I'm in an accident on Winchester Road between the subdivisions?", a: "Call us and your local law enforcement, then stay safe out of traffic if you can. We know the pull-off points on this stretch and will clear your vehicle without blocking the only route through." },
+      { q: "Do you handle incidents near the airport or on Keller Road?", a: "Yes. We respond to the Keller Rd corridor and the airport area with the same priority as freeway calls, and we coordinate with airport operations if access is affected." },
+    ],
+  },
+
+  "french-valley:roadside-assistance": {
+    hook: "French Valley's new subdivisions mean long commutes, aging cars, and construction everywhere: three ingredients for dead batteries, flat tires, and breakdowns at the worst possible hour. When it happens on the way to work, we're the call.",
+    content: [
+      "Dead batteries top the list, and they cluster around the school runs and the commute windows. Cars that sit in the sun all day at the office, school runs that drain a marginal battery, and the stop-and-go on French Valley Parkway all contribute, and valley summer heat finishes the job by July. We resolve most battery calls in under fifteen minutes with heavy-duty jump packs that handle everything from compacts to full-size trucks.",
+      "Construction debris is the tire problem of the moment in French Valley. The new subdivisions along Thompson Rd, Mesa Rd, and Calle del Sol generate constant hauling traffic, and screws, nails, and rebar scraps end up on the pavement and the unpaved shoulders. Flats from debris usually can't be safely patched on the road shoulder, so we carry spares for common sizes and tow to a tire shop in Temecula or Murrieta when the tire is beyond saving.",
+      "Overheating hits the commuter fleet hardest on the grades and the long lights of French Valley Parkway and Winchester Road. Aging cooling systems, marginal coolant, and a summer commute that stops and starts at every intersection push engines past their limit. We check steam, coolant, and belts on scene, top off when it's safe, and flatbed the car to a shop when the fix is beyond a roadside repair.",
+    ],
+    localAngle: "French Valley is a bedroom community: thousands of cars leave every morning and return every night, and most of them are maintained on a schedule that doesn't match the heat and the miles. We see the result at the commute windows, and we stage our roadside coverage around them.",
+    faqs: [
+      { q: "Can you jump-start my car at the school pickup line?", a: "Yes, and those are some of our most common French Valley calls. We resolve them fast so you're not stuck blocking the pickup loop." },
+      { q: "What if I have a flat from construction debris on the new subdivision roads?", a: "We assess it on scene: patchable punctures get plugged, destroyed tires get a spare or a tow to a shop in Temecula or Murrieta. Tell the dispatcher which development road you're on." },
+      { q: "Do you help with lockouts in the airport community?", a: "Yes, all makes and models, including the hangar-home neighborhoods around Enterprise Way and Aviation Dr. We flag rush-hour lockouts as priority so you're not late on top of locked out." },
+    ],
+  },
+
+  "french-valley:long-distance-towing": {
+    hook: "French Valley has one foot in the Temecula wine country and one in the commuter corridor to the 15, with Murrieta, Temecula, and the whole IE a short drive away. When a trip out of the area ends in a breakdown, the tow home is usually a long one.",
+    content: [
+      "The most common long-distance tow out of French Valley follows Winchester Road down to Temecula and the 15 corridor, where commuters work and shop and where the nearest dealerships and specialty shops are. Commuters who live on Keller Rd or French Valley Parkway and work in Temecula or Murrieta break down on the way in or home, and we recover them from the Winchester Rd corridor or the freeway ramps and flatbed the car back to the driver's own mechanic.",
+      "The second stream runs north and east: tows toward Menifee, Perris, and the rest of the valley for residents whose cars fail on the rural stretches of Keller Rd, Auld Rd, and the vineyard roads. These corridors have long gaps with no services, and the wine country edge: Mesa Rd and Calle del Sol: is where construction traffic and vineyard trucks have worn the pavement thin. We run these routes regularly and know the safe staging points and the soft shoulders to avoid.",
+      "Vehicle delivery work completes the picture: private-party sales between the new subdivisions and the surrounding cities, trade-ins going to dealers in Temecula and Murrieta, and the occasional classic car or ranch truck moving between properties. Every transport is insured and photo-documented, and we schedule around existing routes so the customer pays for the distance, not a dedicated run.",
+    ],
+    localAngle: "French Valley's location between Temecula, Murrieta, and the valley makes it a frequent starting point for trips in every direction, and the rural corridors out of town are where most long-distance breakdowns happen. Our drivers know these roads, including which shoulders will hold a loaded flatbed and which won't.",
+    faqs: [
+      { q: "How much does it cost to tow from French Valley to Temecula?", a: "For a standard passenger car, approximately $150 to $250 depending on the exact pickup point and route. Firm quote before we hook up, always." },
+      { q: "Can you tow a car from Keller Road to a shop in Murrieta?", a: "Yes. We run that corridor regularly and know the staging points. Flatbed for anything over ten miles, delivered to your shop or home." },
+      { q: "Do you handle vehicle delivery for private sales in the new subdivisions?", a: "Yes. Full insurance, photo documentation before and after, and scheduling around our existing routes so you pay only for the distance." },
+    ],
+  },
+
+  "french-valley:motorcycle-towing": {
+    hook: "French Valley's vineyard roads and the quiet lanes around the airport draw riders from Temecula and Murrieta, while the commuter corridors bring through-traffic on two wheels. Both face the same problem: gravel, dust, and construction debris on roads that look tame.",
+    content: [
+      "The wine country edge: Mesa Rd, Calle del Sol, and the lanes off Keller Rd: is where we handle most local motorcycle recoveries. Vineyard trucks and construction traffic drag material onto the pavement, dust cuts visibility on the curves, and a rider who clips the gravel edge can go down with no traffic around to help. We recover these bikes with soft straps and padded rails, and when the bike has body damage from a fall, we document everything for insurance and pad the exposed areas before loading.",
+      "Commuter riders on French Valley Parkway and Winchester Road account for the mechanical calls: overheating, electrical failures, and flats from the same construction debris that damages car tires. The long lights and stop-and-go on the Parkway punish bikes with marginal cooling, especially in summer when the pavement temperature climbs. We carry a motorcycle jump pack and coolant on every truck and can handle most of these on the shoulder without a specialty vehicle.",
+      "The airport community around Enterprise Way and Aviation Dr brings its own flavor: riders who live in the hangar-home neighborhoods, plus the occasional unusual load like a small plane part or a custom bike that needs careful tie-down planning. We treat every bike recovery as a load we're responsible for, which means the right straps, the right chocks, and no shortcuts, whether it's a commuter scooter or a full-dress touring bike.",
+    ],
+    localAngle: "French Valley riding splits between the fast commuter corridors and the quiet vineyard and airport lanes, and both surfaces are harder on bikes than they look: debris, dust, and heat. Our recoveries here pair fast response with careful loading, because the roads that fail bikes are the same roads that make a mistake expensive.",
+    faqs: [
+      { q: "Do you charge extra for motorcycle towing from the vineyard roads?", a: "No. Same base rate as a passenger car, and soft straps, wheel chocks, and padded rails are standard on every truck." },
+      { q: "What if my bike went down on gravel near Mesa Road?", a: "We'll secure it with extra padding and auxiliary straps, document any damage for insurance, and deliver it to your shop in Temecula, Murrieta, or back in French Valley." },
+      { q: "Can you handle a bike that overheats on French Valley Parkway at rush hour?", a: "Yes. We carry coolant and a motorcycle jump pack, and if it won't restart, we'll flatbed it to your shop. We flag rush-hour bike calls so you're not waiting in traffic." },
+    ],
+  },
+
+  "french-valley:heavy-duty-towing": {
+    hook: "French Valley's farms, airport, and construction sites put heavy trucks on the same roads as ten thousand commuters: equipment movers, hay haulers, and semis headed for the 15. When a heavy vehicle fails on French Valley Parkway or Keller Road, the corridor shuts down.",
+    content: [
+      "Construction equipment moving between French Valley's development sites is the fastest-growing heavy-duty category. Excavators, dump trucks, and graders travel the parkway and the subdivision roads at all hours, and a breakdown mid-route blocks travel lanes that the morning commute depends on. We recover these with low-boys and rotators, plan the route before we move anything, and coordinate with the county when a lane closure or oversized load permit is needed.",
+      "Farm and ranch heavy work on the Keller Road corridor and the wine country edge remains steady: tractors, hay trucks, and the occasional livestock trailer moving between properties. Keller Rd is rural with blind curves, and a disabled farm truck there affects access to the airport and multiple properties. Our operators know the corridor's pull-offs and soft shoulders, and livestock trailer failures get the animal-first treatment: ventilation, calm, and the shortest safe time on the road.",
+      "Semi and box truck traffic headed to the 15 and the warehouse district passes through French Valley on Winchester Road and the Parkway, and breakdowns on those approaches back up into the subdivisions. We clear freeway-bound commercial calls with priority and coordinate with CHP when the ramps are affected. Whether it's a delivery box truck at the Thompson Rd intersection or a semi on the parkway, the goal is the same: get it off the corridor and to a yard or shop fast.",
+    ],
+    localAngle: "Heavy-duty work in French Valley is commuter-adjacent: big equipment on roads that ten thousand people drive every day, with no alternate routes through the subdivisions. We treat every heavy recovery here as a traffic incident first, clearing lanes and staging safely before anything else.",
+    faqs: [
+      { q: "Can you recover heavy equipment from a construction site off the parkway?", a: "Yes. We bring low-boys and rotators, assess site access and ground conditions, and coordinate lane closures when needed. Route planning comes before anything moves." },
+      { q: "What if a hay truck or tractor is blocking Keller Road?", a: "We clear it with priority and coordinate with the county if needed. The corridor serves the airport and multiple properties, so a fast, clean recovery matters to everyone." },
+      { q: "Do you handle semis and box trucks on the commuter corridors?", a: "Yes, including freeway-bound traffic on Winchester Road and the Parkway. We coordinate with CHP when ramps are affected and dispatch priority for commercial calls." },
+    ],
+  },
+
+  // ─── WILDOMAR ────────────────────────────────────────────
+
+  "wildomar:emergency-towing": {
+    hook: "Wildomar is a hilly commuter town built on the I-15 corridor, and its two main roads: Clinton Keith Road and Grand Avenue: carry the daily rush between the freeway, the schools, and the hills. When a crash happens on a grade or a ramp, traffic backs up in every direction.",
+    content: [
+      "The Clinton Keith Road corridor feeding the I-15 ramps is our most frequent emergency zone in Wildomar. Commuters merge onto the freeway in stop-and-go conditions, and ramp fender benders and rear-end crashes at the signalized intersections back up onto both the ramp and the surface street. We clear these with priority and coordinate with CHP when the freeway itself is affected, because a stalled recovery on the ramp makes the congestion worse by the minute.",
+      "The I-15 corridor through Wildomar sees high-speed crashes, especially on the grade south of town where trucks and commuters share the road at speed. A rollover or multi-vehicle crash on the freeway near Wildomar shuts down lanes and draws every resource in the area. We respond alongside CHP, staging our trucks off the travel lanes until the scene is secure, then moving in to clear vehicles as the lanes reopen.",
+      "The hills of Bundy Canyon and Bear Creek generate their own category: winding roads, steep driveways, wildlife crossings at dawn and dusk, and stop-and-go traffic that doesn't exist on the flat parts of town. A breakdown on Bundy Canyon Rd blocks access to the properties above, and the recovery has to account for grades a standard tow can't manage. Our drivers know which of these roads can turn a truck around and which need a winch or a staged approach.",
+    ],
+    localAngle: "Wildomar's hills and its dependence on two corridors: Clinton Keith and the I-15 itself: mean emergencies cluster where drivers have the least room to maneuver. We stage coverage around the commute windows and the school runs, and our drivers know every ramp, grade, and turn-around on the hill roads.",
+    faqs: [
+      { q: "How fast can you get to a crash on Clinton Keith Road?", a: "15 to 25 minutes from dispatch, faster during commute when we have a driver staged near the I-15 ramps. We route to you on the surface streets rather than fighting the ramp backup." },
+      { q: "What if my car breaks down on the I-15 grade through Wildomar?", a: "Get as far onto the shoulder as you safely can, stay belted in, hazards on, and call us and CHP. We'll respond with lights on and coordinate the recovery as lanes allow." },
+      { q: "Do you handle incidents on Bundy Canyon or Bear Creek roads?", a: "Yes, including on the steep sections where a standard truck can't safely turn around. We'll tell you what to expect and get the right rig to your location." },
+    ],
+  },
+
+  "wildomar:roadside-assistance": {
+    hook: "Wildomar's commuters climb the grades twice a day, the hill roads eat tires and brakes, and the I-15 corridor strands drivers far from home. Roadside help here has to know the hills as well as the freeway.",
+    content: [
+      "Dead batteries top the list, clustered around the school runs and the Grand Avenue shopping strip. Cars parked in the sun while parents shop, school pickup loops that drain a marginal battery, and commuters whose cars sit at the freeway park-and-ride all day add up, and the valley heat finishes them by summer. We carry heavy-duty jump packs and resolve most calls in under fifteen minutes.",
+      "The hill roads around Bundy Canyon and Bear Creek are hard on tires, brakes, and cooling systems. Steep grades strain brakes on the way down and cooling systems on the way up, and the oak-lined lanes drop leaves, acorns, and the occasional rock onto the pavement. Brake and cooling calls from these hills spike in summer, and a car that smells hot on Bundy Canyon Rd should pull over before the damage is done: we'll check it on scene and tow if needed.",
+      "Grand Avenue and the Old Town stretch generate the urban-style calls: overheating at the stoplights, flats from debris in the lot areas, and lockouts at the shops. These are quick for us, but they tie up traffic on a commercial strip that has nowhere to pull over, so we clear them fast and keep the road moving.",
+    ],
+    localAngle: "Wildomar's geography does the work of predicting our calls: grades strain brakes and cooling systems, oak country drops debris on the pavement, and the freeway corridor strands drivers far from the flat part of town. We carry the gear for all of it: jump packs, spare tires, coolant, and brake checks on request.",
+    faqs: [
+      { q: "Can you jump-start a car at the park-and-ride near the I-15?", a: "Yes, and that's one of our most common Wildomar calls. We're usually done in under fifteen minutes with a heavy-duty jump pack." },
+      { q: "What if my brakes smell hot coming down Bundy Canyon?", a: "Pull over at the first safe spot and call us. We'll check the brakes and cooling system on scene and flatbed the car to a shop if the pads or rotors are done." },
+      { q: "Do you help with lockouts on Grand Avenue?", a: "Yes, all makes and models. We clear them fast so you're not blocking the commercial strip, and we'll be there within 20 minutes." },
+    ],
+  },
+
+  "wildomar:long-distance-towing": {
+    hook: "Wildomar is a bedroom community feeding the I-15 corridor, with jobs in Temecula, Murrieta, Riverside, and the coast beyond. When the commute ends in a breakdown on the freeway, the tow home is a long one: and we do it right.",
+    content: [
+      "The most common long-distance tow out of Wildomar follows the I-15 south to Temecula and beyond, where many residents work and where the nearest dealerships and specialty shops are. Commuters whose cars fail on the freeway or the Clinton Keith ramps need the vehicle taken to a shop they trust, and we flatbed every tow over ten miles to protect tires, alignment, and drivetrain on the long haul.",
+      "Northbound tows toward Riverside and the 60 and 215 corridors are the second stream: residents working the warehouse district, students at the colleges, and drivers whose cars fail on I-15 between Wildomar and the bigger cities. These runs pass rural stretches with limited services, and a breakdown there is a genuine cross-county recovery. We know the safe staging points and the mile markers on this corridor, and we coordinate with CHP when the recovery touches the travel lanes.",
+      "Vehicle delivery work rounds out the mix: private-party sales between Wildomar and the surrounding cities, trade-ins going to dealerships in Temecula and Murrieta, and the occasional classic car moving between collectors. Every transport is insured and photo-documented, and we schedule around existing routes so the customer pays for the distance, not a dedicated run.",
+    ],
+    localAngle: "Wildomar's position on the I-15 corridor makes long-distance work the backbone of its towing demand: south to Temecula and the coast, north to Riverside and the 60 and 215 junction. Our flatbed fleet and route knowledge keep those hauls safe, and our quotes are firm before we hook up.",
+    faqs: [
+      { q: "How much does it cost to tow from Wildomar to Temecula?", a: "For a standard passenger car, approximately $150 to $250 depending on the exact route. Firm quote before we hook up, always, and flatbed for anything over ten miles." },
+      { q: "Can you tow a broken-down car from the I-15 to Riverside?", a: "Yes. We run that corridor regularly and know the staging points. Your car goes on a flatbed and we deliver to your shop or home anywhere in the area." },
+      { q: "Do you handle vehicle delivery for private sales?", a: "Yes, including cars sold between Wildomar and the surrounding cities. Full insurance, photo documentation, and scheduling around our existing routes." },
+    ],
+  },
+
+  "wildomar:motorcycle-towing": {
+    hook: "Wildomar's hills: Bundy Canyon, Bear Creek, and the grades off Clinton Keith: are a weekend favorite for riders, while the I-15 corridor brings through-traffic on two wheels. Both share the same risks: wildlife, gravel, and heat on roads that punish mistakes.",
+    content: [
+      "The hill roads around Wildomar are where we handle most local motorcycle recoveries, and the common thread is the road surface itself. Oak leaves, acorns, gravel washed off the driveways, and wildlife crossings at dawn and dusk make these lanes unpredictable, and a rider who pushes a blind curve can go down with no traffic to help. We recover downed bikes with soft straps and padded rails, document damage for insurance, and pad exposed areas before loading.",
+      "Commuter and through-riders on the I-15 and Clinton Keith corridor account for the mechanical calls: overheating, electrical failures, and flats from debris on the freeway. A bike that fails on the I-15 is in the worst possible spot, with trucks passing at speed and no shoulder to spare. We respond with lights on and get the bike loaded fast, offering the rider a ride to a safe meeting point while the bike is transported.",
+      "The Grand Avenue corridor draws local riders for errands and short hops, and those calls are the quick ones: a dead battery at the market, a key locked in the saddlebag, a flat in the parking lot. We carry a motorcycle jump pack and a full tie-down kit on every truck, so the closest driver handles these without waiting for a specialty vehicle.",
+    ],
+    localAngle: "Wildomar riding is split between the freeway corridor and the hill roads, and the hills are where the recoveries get interesting: grades, gravel, and wildlife mean a downed bike can be hard to reach. Our drivers know which roads can take a truck and which need a staged approach.",
+    faqs: [
+      { q: "Do you charge extra for motorcycle towing from the hill roads?", a: "No. Same base rate as a passenger car, and soft straps, wheel chocks, and padded rails are standard on every truck." },
+      { q: "What if my bike went down on a blind curve on Bundy Canyon?", a: "We'll scout the approach, secure the bike with extra padding and auxiliary straps, document damage, and deliver it to your shop in Temecula, Murrieta, or back in Wildomar." },
+      { q: "Can you help if my bike dies on the I-15?", a: "Yes, and we treat freeway bike calls as priority. We'll get you and the bike off the corridor fast, with a ride to a safe spot while it's loaded." },
+    ],
+  },
+
+  "wildomar:heavy-duty-towing": {
+    hook: "Wildomar's hills and freeway corridor carry a steady stream of heavy traffic: construction equipment for the hill developments, delivery trucks for the commercial strip, and semis climbing the I-15 grade. When something heavy fails, the hills make the recovery harder than anywhere else we cover.",
+    content: [
+      "The I-15 grade through Wildomar is the heavy-duty hotspot: semis, concrete haulers, and oversized loads climb and descend the grade daily, and brake failures and breakdowns on the downgrade are the highest-risk calls we handle here. A disabled semi on the grade shuts down lanes and draws CHP immediately. We respond with rotators and heavy-duty trucks, coordinate the lane closures, and stage the recovery to protect traffic on the downgrade, where a second incident is the constant risk.",
+      "Construction equipment for Wildomar's hill developments: the subdivisions going up around Bear Creek and the ridge roads: moves on corridors like Clinton Keith and Baxter Rd that climb and turn. A dump truck or excavator that fails on a hill road blocks the only access to the site above, and the recovery has to handle the grade with a loaded low-boy. Our operators scout the route first, check the turn-arounds and the shoulder conditions, and only then commit the rig.",
+      "Commercial traffic on Grand Avenue and the Old Town strip rounds out the work: box trucks, delivery vans, and the occasional heavy load to the shops. These calls are usually simpler than the hill work, but the commercial strip has no pull-over space, so we clear the vehicle fast and keep the road moving. Whether it's a semi on the grade or a delivery truck on Grand, the priority is the same: get it off the corridor and to a yard or shop.",
+    ],
+    localAngle: "Heavy-duty work in Wildomar is hill work: the I-15 grade for semis, the ridge roads for construction equipment, and the commercial strip for delivery trucks. Grades, blind curves, and limited turn-arounds mean every recovery is planned before a rig commits, and our operators have the hill experience to do it right.",
+    faqs: [
+      { q: "Can you handle a semi breakdown on the I-15 grade through Wildomar?", a: "Yes. Rotators and heavy-duty trucks, CHP coordination for lane closures, and priority dispatch for any incident on the grade where a second crash is the real risk." },
+      { q: "Can you recover construction equipment from a hill development?", a: "Yes. We scout the route, check turn-arounds and shoulder conditions, and bring the right low-boy and rigging. The grade gets assessed before anything moves." },
+      { q: "Do you clear delivery trucks off Grand Avenue?", a: "Yes, and fast, because the commercial strip has nowhere to pull over. We get the vehicle to a yard or shop and keep the road moving." },
+    ],
+  },
+
+  // ─── MORENO VALLEY ───────────────────────────────────────
+
+  "moreno-valley:emergency-towing": {
+    hook: "Moreno Valley is the biggest market we cover: 210,000 people at the 60 and 215 junction, with the World Logistics Center's truck traffic, March Air Reserve Base, and the mall all generating accidents at every hour. When something happens here, it happens big.",
+    content: [
+      "The 60 and 215 interchange is the busiest emergency zone in our coverage area. Tight ramps, heavy truck traffic, and merge-point rear-end crashes keep our trucks moving through the afternoon and overnight hours, when the warehouse district runs at full tilt. We clear these calls in coordination with CHP and Caltrans, staging our trucks off the travel lanes until the scene is secure, then moving in as lanes reopen.",
+      "The warehouse district around the World Logistics Center generates its own accident pattern: semis and box trucks moving between the yards and the freeway, with intersection crashes on Meridian Pkwy, Harley Knox Blvd, and Nason St at all hours. A collision involving a big rig is a multi-agency response, and we're the local operator with the heavy equipment and the working relationships to handle the recovery while CHP manages the scene.",
+      "The mall and town center area on Sunnymead Blvd and Day St produces the retail-cluster calls: parking lot collisions, pedestrian-adjacent incidents, and the fender benders that spike around the holidays. These are lower speed but higher volume, and we clear them fast so the lots keep flowing. We also cover the March Air Reserve Base area, where base traffic mixes with the surrounding commercial streets on Alessandro Blvd and Heacock St, and where a base-adjacent incident needs coordination with base security and local PD alike.",
+    ],
+    localAngle: "Moreno Valley's scale changes the nature of emergency towing: freeway interchanges, a 24-hour warehouse district, a base, and a mall all generate incidents at different hours, and the response has to be sized to match. We keep heavy and standard trucks staged across the city so the right rig is always closest.",
+    faqs: [
+      { q: "How fast can you get to an accident at the 60 and 215 interchange?", a: "15 to 20 minutes from dispatch in normal traffic. We coordinate with CHP on approach and stage off the travel lanes until the scene is secure, then clear vehicles as lanes reopen." },
+      { q: "Do you handle big-rig accidents in the warehouse district?", a: "Yes. We have the heavy equipment and the experience for semi and box truck collisions on Meridian Pkwy, Harley Knox Blvd, and Nason St, and we work alongside CHP and the facility operators." },
+      { q: "What if I'm in a parking lot collision at the Moreno Valley Mall?", a: "Call us and exchange information as usual. We clear parking lot incidents fast so the lots keep flowing, and we can tow to a body shop anywhere in the city." },
+    ],
+  },
+
+  "moreno-valley:roadside-assistance": {
+    hook: "Moreno Valley's size means its roadside calls run the full range: dead batteries at the mall, flat tires from warehouse debris, overheated commuters on the 60, and military and civilian vehicles around the base. We handle them all, at any hour.",
+    content: [
+      "Dead batteries are the volume call, clustered around the mall, the park-and-rides, and the school runs on Sunnymead Blvd and Day St. Cars that sit in the sun all day, short trips that never recharge a battery, and the valley heat that finishes marginal batteries by July all add up across a city of 210,000. We carry heavy-duty jump packs on every truck and resolve most battery calls in under fifteen minutes.",
+      "The warehouse district generates the debris flats: screws, nails, and metal strapping from the logistics yards end up on Meridian Pkwy, Harley Knox Blvd, and Nason St, and truck and car tires alike pick them up. These flats usually can't be safely patched on the road shoulder, so we carry spares for common sizes and tow to a tire shop when the tire is beyond saving. We also handle a steady stream of truck tire issues at the yards themselves, where a fleet manager needs a fast fix to keep a load moving.",
+      "Overheating on the 60 and 215 corridors is the summer peak: commuters in stop-and-go traffic with aging cooling systems, plus the truck traffic that radiates heat onto the whole interchange. We check steam, coolant, and belts on scene, top off when it's safe, and flatbed the car to a shop when the fix is beyond a roadside repair. Around March Air Reserve Base, we also serve the surrounding commercial streets on Alessandro Blvd and Heacock St, where base-adjacent traffic patterns create their own rush-hour breakdowns.",
+    ],
+    localAngle: "Moreno Valley is a city of 210,000 with a warehouse district that runs around the clock, so roadside demand never sleeps: batteries at the mall by day, debris flats in the yards by night, and overheated commuters on the 60 at both ends of the day. Our coverage is staged across the city to match.",
+    faqs: [
+      { q: "Can you jump-start my car at the Moreno Valley Mall?", a: "Yes, and that's one of our most common calls in the city. We're usually done in under fifteen minutes with a heavy-duty jump pack, and we can test the battery on scene." },
+      { q: "What if I have a flat from warehouse debris on Meridian Parkway?", a: "We assess it on scene: patchable punctures get plugged, destroyed tires get a spare from our truck or a tow to a tire shop. Fleet managers can call us directly for yard-side tire service." },
+      { q: "Do you help with lockouts around the base or the mall?", a: "Yes, all makes and models, civilian and military vehicles alike. Tell the dispatcher your location and we'll be there, usually within 20 minutes." },
+    ],
+  },
+
+  "moreno-valley:long-distance-towing": {
+    hook: "Moreno Valley sits at the 60 and 215 junction, the biggest crossroads in our coverage area: west to Riverside and LA, north to San Bernardino, south toward Temecula. When a trip out of town ends in a breakdown, the tow can run in any direction, and we cover them all.",
+    content: [
+      "The most common long-distance tow out of Moreno Valley follows the 60 west toward Riverside and the greater LA basin, where much of the city's workforce commutes and where the nearest specialty shops and dealerships are. Commuters whose cars fail on the 60 or the interchange ramps need the vehicle taken to a shop they trust, and we flatbed every tow over ten miles to protect tires, alignment, and drivetrain on the long haul.",
+      "The second stream runs every other direction the junction offers: north on the 215 toward San Bernardino, east toward Perris and the San Jacinto Valley, and south toward Temecula. Each corridor has its own failure points: the 60's grades and truck traffic, the 215's stop-and-go, and the rural stretches east of Perris where services thin out. We know the staging points, the mile markers, and the shops along each route, and we coordinate with CHP when a recovery touches the travel lanes.",
+      "Vehicle delivery work is a major part of our Moreno Valley long-distance business: trade-ins bound for dealers across the IE, private-party sales between the city and its neighbors, and commercial vehicles moving between the warehouse district and other facilities. The scale of the city means this work is constant, and we schedule it around existing routes so customers pay for the distance, not a dedicated run.",
+    ],
+    localAngle: "Moreno Valley's position at the 60 and 215 junction makes it the axle of our long-distance coverage: nearly every route in the region passes through or starts here. Our flatbed fleet, route knowledge, and CHP relationships keep those hauls safe in every direction.",
+    faqs: [
+      { q: "How much does it cost to tow from Moreno Valley to Riverside?", a: "For a standard passenger car, approximately $150 to $250 depending on the exact route and whether the car is on the 60 or a surface street. Firm quote before we hook up, always." },
+      { q: "Can you tow a broken-down car from the 60 to a shop in San Bernardino?", a: "Yes. We run that corridor regularly and know the staging points. Flatbed for anything over ten miles, delivered to your shop or home." },
+      { q: "Do you handle commercial vehicle transport between warehouse facilities?", a: "Yes, including trucks and trailers moving between the World Logistics Center area and other yards. Insured, documented, and scheduled around our routes." },
+    ],
+  },
+
+  "moreno-valley:motorcycle-towing": {
+    hook: "Moreno Valley's freeways: the 60 and the 215: are the fastest way across the city for riders, while the east side streets and the base area draw local riders for errands and weekend loops. Both put bikes in mixed traffic with big trucks, and that's where the risk lives.",
+    content: [
+      "Freeway recoveries on the 60 and 215 are the highest-risk motorcycle calls in Moreno Valley. A bike that fails in the truck lanes or at the interchange ramps is surrounded by semis and commuter traffic at speed, with no shoulder to spare. We treat freeway bike calls as priority, respond with lights on, and get the bike loaded fast, offering the rider a ride to a safe meeting point while it's transported.",
+      "The east side and residential streets: Sunnymead Blvd, Ironwood Ave, Graham St: generate the more routine calls: dead batteries at the grocery store, flats from the same warehouse debris that hits cars, and the occasional key locked in a saddlebag. These are quick for us because we carry a motorcycle jump pack and a full tie-down kit on every truck, so the closest driver handles them without waiting for a specialty vehicle.",
+      "The base area and the warehouse district create a third pattern: riders and riders-adjacent traffic mixing with big trucks on Alessandro Blvd, Heacock St, and the yard roads. A bike that goes down near a warehouse yard is hard to see from a semi cab, and the recovery needs to happen fast and safely. We coordinate with the yard operators and base-adjacent security when needed, and we document everything for insurance when the bike went down rather than broke down.",
+    ],
+    localAngle: "Moreno Valley motorcycle calls are defined by mixed traffic: bikes among the semis on the 60 and 215, among the yard trucks in the warehouse district, and among commuters on the east side. Our recoveries pair fast response with careful loading, because here a bike is the smallest vehicle on the road.",
+    faqs: [
+      { q: "Do you charge extra for motorcycle towing on the freeway?", a: "No. Same base rate as a passenger car, and soft straps, wheel chocks, and padded rails are standard on every truck. Freeway bike calls get priority dispatch." },
+      { q: "What if my bike died in the truck lanes on the 60?", a: "Get as far onto the shoulder as you safely can, stay clear of traffic, and call us and CHP. We'll respond with lights on and get you and the bike off the corridor fast." },
+      { q: "Can you help with a bike that went down near the warehouse district?", a: "Yes. We'll secure it with extra padding and auxiliary straps, document the damage, and deliver it to your shop. We coordinate with yard operators when access is needed." },
+    ],
+  },
+
+  "moreno-valley:heavy-duty-towing": {
+    hook: "Moreno Valley is the heavy-duty capital of our coverage area: the World Logistics Center and the surrounding warehouse district put more big-rig traffic on the 60, 215, Meridian Pkwy, and Harley Knox Blvd than any other city we serve. When a semi fails here, it's a 24-hour-a-day problem with a 24-hour-a-day solution.",
+    content: [
+      "The warehouse district is our primary heavy-duty zone: semis, box trucks, and reefers moving between the World Logistics Center yards and the freeways around the clock, with breakdowns and trailer failures the number one call. A big-rig breakdown on Meridian Pkwy or Harley Knox Blvd at 3 AM blocks a yard entrance that fleets depend on, and the recovery has to be fast, coordinated with the facility, and safe around the constant traffic. We keep rotators and heavy-duty trucks staged nearby around the clock and work directly with fleet and yard operators on recurring accounts.",
+      "The 60 and 215 corridors through Moreno Valley carry some of the region's heaviest through-traffic: semis climbing the grades, oversized loads, and the inevitable brake and cooling failures on the downgrades. A disabled semi on the 60 near the interchange shuts down lanes and draws CHP immediately, and the recovery involves lane closures, careful staging, and a rotator with the capacity to clear the load. We treat every freeway heavy call as a traffic incident first and coordinate the closure before anything moves.",
+      "March Air Reserve Base and the surrounding commercial streets add a third stream: military vehicles, support trucks, and the commercial traffic serving the base area on Alessandro Blvd, Heacock St, and Eucalyptus Ave. These calls range from routine fleet recoveries to the occasional oversized or specialized vehicle, and we coordinate with base security and the relevant commands as needed. We also handle construction and dump truck work tied to the city's ongoing development, from site-to-site moves to breakdown recoveries on the new roads.",
+    ],
+    localAngle: "Moreno Valley's heavy-duty demand is unlike any other city we serve: a 24-hour warehouse district, two major freeways, a base, and continuous development all generating big-rig work. We sized our fleet and our coverage for it: rotators staged around the clock, fleet accounts for the yards, and CHP relationships for the freeway recoveries.",
+    faqs: [
+      { q: "What class trucks can you handle in the warehouse district?", a: "Class 3 through Class 8: box trucks, reefers, semi-tractors, and full trailers, with rotators for the heaviest recoveries. We offer fleet accounts for yard operators with priority dispatch." },
+      { q: "Do you coordinate with CHP for freeway heavy recoveries on the 60?", a: "Yes. We handle lane closures and staging in coordination with CHP for every freeway recovery, and we clear the travel lanes first before moving the load." },
+      { q: "Can you recover military or specialized vehicles near March Air Reserve Base?", a: "Yes, coordinating with base security as needed. We handle military fleet recoveries and oversized or specialized vehicles on and around the base area." },
+    ],
+  },
 };
