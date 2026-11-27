@@ -42,6 +42,11 @@ export function localBusinessSchema(): string {
       { "@type": "City", name: "Sage" },
       { "@type": "City", name: "Idyllwild" },
       { "@type": "City", name: "Aguanga" },
+      { "@type": "City", name: "Romoland" },
+      { "@type": "City", name: "Nuevo & Lakeview" },
+      { "@type": "City", name: "French Valley" },
+      { "@type": "City", name: "Wildomar" },
+      { "@type": "City", name: "Moreno Valley" },
     ],
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
