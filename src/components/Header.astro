@@ -10,7 +10,7 @@ const navLinks = [
 ];
 ---
 
-<header class="bg-dark sticky top-0 z-50">
+<header id="site-header" class="bg-dark sticky top-0 z-50">
   <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
     <a href="/" class="flex items-center gap-2">
       <img src="/logo.png" alt="Hemet Towing" class="h-10 md:h-12 w-auto" />
@@ -99,4 +99,23 @@ const navLinks = [
       })
     );
   }
+
+  // Hide-on-scroll-down header + mobile CTA bar (B&F pattern, source: rrcustoms 88c8fea)
+  const header = document.getElementById("site-header");
+  const ctaBar = document.getElementById("mobile-cta-bar");
+  let lastY = window.scrollY;
+  const onScroll = () => {
+    const y = window.scrollY;
+    if (Math.abs(y - lastY) > 6) {
+      const goingDown = y > lastY && y > 120; // never hide near the top
+      const atBottom =
+        y + window.innerHeight > document.documentElement.scrollHeight - 140;
+      const hidden = goingDown && !atBottom;
+      header?.classList.toggle("header-hidden", hidden);
+      ctaBar?.classList.toggle("show", hidden);
+      lastY = y;
+    }
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
 </script>
