@@ -54,7 +54,7 @@ const navLinks = [
   <div id="drawer-backdrop" class="fixed inset-0 bg-black/50 z-[58] opacity-0 pointer-events-none transition-opacity duration-300 md:hidden"></div>
   <aside
     id="mobile-drawer"
-    class="fixed top-0 right-0 h-full w-[85%] max-w-sm bg-dark z-[60] translate-x-full transition-transform duration-300 ease-out flex flex-col md:hidden"
+    class="fixed top-0 right-0 h-full w-[85%] max-w-sm bg-dark z-[60] translate-x-full invisible transition-[transform,visibility] duration-300 ease-out flex flex-col md:hidden"
     role="dialog"
     aria-modal="true"
     aria-label="Menu"
@@ -119,6 +119,7 @@ const navLinks = [
 
   const setDrawer = (open: boolean) => {
     drawer?.classList.toggle("translate-x-full", !open);
+    drawer?.classList.toggle("invisible", !open);
     if (backdrop) {
       backdrop.classList.toggle("opacity-100", open);
       backdrop.classList.toggle("pointer-events-auto", open);
