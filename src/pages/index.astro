@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import { Image } from "astro:assets";
 import Phone from "../components/Phone.astro";
+import FinalCTA from "../components/FinalCTA.astro";
 import TrustBadges from "../components/TrustBadges.astro";
 import QuoteForm from "../components/QuoteForm.astro";
 import { breadcrumbSchema, faqSchema, localBusinessSchema } from "../lib/schema";
@@ -232,16 +233,7 @@ const faqs = [
     </div>
   </section>
 
-  <!-- Final CTA -->
-  <section class="py-20 bg-gradient-to-br from-emergency to-emergency-dark text-white text-center relative overflow-hidden">
-    <div class="absolute inset-0 opacity-10">
-      <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
-    </div>
-    <div class="max-w-3xl mx-auto px-4 relative">
-      <h2 class="text-3xl md:text-4xl font-bold mb-3">Stranded? We're on the Way.</h2>
-      <p class="text-emergency-light text-lg mb-8">One call connects you to Hemet's fastest towing response.</p>
-      <Phone variant="hero" />
-      <p class="text-emergency-light/60 text-sm mt-4">24/7 &bull; No extra charge for nights, weekends, or holidays</p>
-    </div>
-  </section>
+  <Fragment slot="cta">
+    <FinalCTA />
+  </Fragment>
 </Layout>

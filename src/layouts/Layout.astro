@@ -53,7 +53,7 @@ const ogImageFull = new URL(ogImage ?? "/images/hemet-towing-branded-hero.webp",
     <main id="main-content">
       <slot />
     </main>
-    <Footer />
+    <Footer><slot name="cta" /></Footer>
     <div class="mobile-cta-bar" id="mobile-cta-bar">
       <a
         href={`tel:${phone}`}
