@@ -17,11 +17,6 @@ export function localBusinessSchema(): string {
       addressRegion: "CA",
       addressCountry: "US",
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 33.7475,
-      longitude: -116.9719,
-    },
     knowsAbout: [
       "Emergency towing",
       "Roadside assistance",
