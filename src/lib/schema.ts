@@ -6,11 +6,11 @@ export function localBusinessSchema(): string {
     "@type": "TowingService",
     name: "Hemet Towing",
     description: "24/7 emergency towing and roadside assistance serving Hemet, CA and the entire San Jacinto Valley.",
-    url: "https://hemettowing.com",
+    url: "https://www.hemettowing.com",
     telephone: phone,
     email: "dispatch@hemettowing.com",
-    image: "https://hemettowing.com/images/hemet-towing-branded-hero.webp",
-    logo: "https://hemettowing.com/logo.png",
+    image: "https://www.hemettowing.com/images/hemet-towing-branded-hero.webp",
+    logo: "https://www.hemettowing.com/logo.png",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Hemet",
@@ -71,7 +71,7 @@ export function serviceSchema(opts: {
       "@type": "TowingService",
       name: "Hemet Towing",
       telephone: phone,
-      url: "https://hemettowing.com",
+      url: "https://www.hemettowing.com",
     },
     areaServed: areas,
     telephone: phone,
@@ -86,7 +86,7 @@ export function breadcrumbSchema(items: { name: string; href: string }[]): strin
       "@type": "ListItem",
       position: i + 1,
       name: item.name,
-      item: `https://hemettowing.com${item.href}`,
+      item: `https://www.hemettowing.com${item.href}`,
     })),
   });
 }
