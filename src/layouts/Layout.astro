@@ -14,11 +14,11 @@ interface Props {
 
 const { title, description, canonical, ogImage } = Astro.props;
 const SITE_NAME = "Hemet Towing";
-const BASE_URL = "https://hemettowing.com";
+const BASE_URL = "https://www.hemettowing.com";
 const fullTitle = title
   ? `${title} | ${SITE_NAME}`
   : "Hemet Towing: 24/7 Emergency Towing in Hemet, CA";
-const canonicalUrl = canonical ?? new URL(Astro.url.pathname, BASE_URL).href;
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname.replace(/(?<=.)\/$/, ""), BASE_URL).href;
 // og:image must stay in public/: social scrapers can't read src/assets.
 // src/assets/hemet-towing-branded-hero.webp is the build-time copy; this
 // public/images one is kept solely as the og source.

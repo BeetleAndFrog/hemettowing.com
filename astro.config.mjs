@@ -3,7 +3,8 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  site: "https://hemettowing.com",
+  site: "https://www.hemettowing.com",
+  trailingSlash: "never",
   integrations: [
     sitemap({
       serialize(item) {
